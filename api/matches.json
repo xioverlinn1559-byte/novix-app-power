@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T00:06:34.668297+00:00",
+  "updatedAt": "2026-12-17T05:45:05.314048+00:00",
   "matches": [
     {
       "id": "kasem-bundit-university-police-tero-ZjoxNjQ4MjI1OmM0ZjI5Mjg1Yzc",
@@ -53,7 +53,7 @@
       "league": "Primera A",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzIzOS5wbmc6MzIwYjVlYzgxYQ.png",
       "matchTime": 1797467400000,
-      "status": "notstarted",
+      "status": "finished",
       "streams": [],
       "streamCount": 0
     },
@@ -67,7 +67,7 @@
       "league": "Liga Nacional",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzIzNC5wbmc6MWIxMWExODBiYg.png",
       "matchTime": 1797472800000,
-      "status": "notstarted",
+      "status": "finished",
       "streams": [],
       "streamCount": 0
     },
@@ -179,7 +179,7 @@
       "league": "Erovnuli Liga 2",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzMyNi5wbmc6YjhmNjhiZDk5OQ.png",
       "matchTime": 1797501600000,
-      "status": "canceled",
+      "status": "suspended",
       "streams": [],
       "streamCount": 0
     },
@@ -403,6 +403,20 @@
       "league": "Pro League",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzMwNy5wbmc6MWUyNGQ5ZGI4NA.png",
       "matchTime": 1797523200000,
+      "status": "notstarted",
+      "streams": [],
+      "streamCount": 0
+    },
+    {
+      "id": "excelsior-31-nec-nijmegen-ZjoxNjQ4MTkyOmJhZDEzN2U2MGI",
+      "title": "Excelsior '31 vs NEC Nijmegen",
+      "homeTeam": "Excelsior '31",
+      "awayTeam": "NEC Nijmegen",
+      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy82MjYzLnBuZzo2ZDgxNGQxYTk5.png",
+      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy80MTMucG5nOmU5YWQ4MTJmMjY.png",
+      "league": "KNVB Beker",
+      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzkwLnBuZzpkZjVkNGE1NGQx.png",
+      "matchTime": 1797529500000,
       "status": "notstarted",
       "streams": [],
       "streamCount": 0
