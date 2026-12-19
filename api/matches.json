@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T19:35:49.589270+00:00",
+  "updatedAt": "2026-12-19T22:32:11.658156+00:00",
   "matches": [
     {
       "id": "sassuolo-parma-ZjoxNTUwMjQ0OmJhZDI0MjNlOWY",
@@ -39,7 +39,7 @@
       "league": "Serie A",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzEzNS5wbmc6ZjIwN2I5MTM4Yw.png",
       "matchTime": 1797709500000,
-      "status": "notstarted",
+      "status": "finished",
       "streams": [],
       "streamCount": 0
     },
@@ -263,7 +263,7 @@
       "league": "La Liga",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzE0MC5wbmc6MDBmZGQzZDA3Mg.png",
       "matchTime": 1797710400000,
-      "status": "notstarted",
+      "status": "finished",
       "streams": [],
       "streamCount": 0
     },
@@ -310,15 +310,15 @@
       "streamCount": 0
     },
     {
-      "id": "ascoli-modena-ZjoxNjAxNjYzOmZjZGNjN2IyMWY",
-      "title": "Ascoli vs Modena",
-      "homeTeam": "Ascoli",
-      "awayTeam": "Modena",
-      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy81MDcucG5nOjg0OWYxYmViNWQ.png",
-      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy84OTkucG5nOjQ2NDg1Nzg3NmY.png",
-      "league": "Serie B",
-      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzEzNi5wbmc6OGE1YjIxNTQ2OA.png",
-      "matchTime": 1797705000000,
+      "id": "deportivo-madryn-colon-santa-fe-ZjoxNjU0NDgyOjQ2YzVjY2I1Njk",
+      "title": "Deportivo Madryn vs Colon Santa Fe",
+      "homeTeam": "Deportivo Madryn",
+      "awayTeam": "Colon Santa Fe",
+      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8xOTI5LnBuZzo2ZDU5MmVmMzY1.png",
+      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy80NDgucG5nOjVkYjJiM2U2MjE.png",
+      "league": "Primera Nacional",
+      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzEyOS5wbmc6ODMyNmViZmFmNw.png",
+      "matchTime": 1797712200000,
       "status": "inprogress",
       "streams": [
         {
@@ -331,457 +331,6 @@
         }
       ],
       "streamCount": 1
-    },
-    {
-      "id": "club-brugge-ii-francs-borains-ZjoxNTU5MjI2OjAxZTZkNWJjMzg",
-      "title": "Club Brugge II vs Francs Borains",
-      "homeTeam": "Club Brugge II",
-      "awayTeam": "Francs Borains",
-      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8xNDEzMC5wbmc6MTZiMzUxZTdlMA.png",
-      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy81ODA1LnBuZzpmYmFlNTE1ZGI0.png",
-      "league": "Challenger Pro League",
-      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzE0NS5wbmc6MjI2MDMyMjFmMw.png",
-      "matchTime": 1797706800000,
-      "status": "inprogress",
-      "streams": [
-        {
-          "id": "stream-1",
-          "streamNo": 1,
-          "embedUrl": "",
-          "source": "lola",
-          "hd": true,
-          "language": "Unknown"
-        }
-      ],
-      "streamCount": 1
-    },
-    {
-      "id": "terrassa-utebo-ZjoxNTcyNDc5OjAyOWNlYTZhOTY",
-      "title": "Terrassa vs Utebo",
-      "homeTeam": "Terrassa",
-      "awayTeam": "Utebo",
-      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy85NjgxLnBuZzozNjRkNTBlODVk.png",
-      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy85ODkxLnBuZzplZDQzZjYwZTI2.png",
-      "league": "Segunda Divisi\u00f3n RFEF - Group 2",
-      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzg3Ni5wbmc6ZmEzNWUxNDU0OA.png",
-      "matchTime": 1797703200000,
-      "status": "inprogress",
-      "streams": [
-        {
-          "id": "stream-1",
-          "streamNo": 1,
-          "embedUrl": "",
-          "source": "lola",
-          "hd": true,
-          "language": "Unknown"
-        }
-      ],
-      "streamCount": 1
-    },
-    {
-      "id": "af-elbasani-teuta-durres-ZjoxNTkwMTIwOjVmYzhhMjgwZWE",
-      "title": "AF Elbasani vs Teuta Durr\u00ebs",
-      "homeTeam": "AF Elbasani",
-      "awayTeam": "Teuta Durr\u00ebs",
-      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8yMDQwNi5wbmc6MDU1ZDZiOTU2YQ.png",
-      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8zMzIwLnBuZzoxNDg1NTI5ZTdi.png",
-      "league": "Superliga",
-      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzMxMC5wbmc6ODMwMzY3ZDQ5MQ.png",
-      "matchTime": 1797701400000,
-      "status": "inprogress",
-      "streams": [
-        {
-          "id": "stream-1",
-          "streamNo": 1,
-          "embedUrl": "",
-          "source": "lola",
-          "hd": true,
-          "language": "Unknown"
-        }
-      ],
-      "streamCount": 1
-    },
-    {
-      "id": "kifisia-atromitos-ZjoxNTkzMzg5OmU4ZjhjZTIyZjU",
-      "title": "Kifisia vs Atromitos",
-      "homeTeam": "Kifisia",
-      "awayTeam": "Atromitos",
-      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy81MDUwLnBuZzphOTIyMTgzZGEw.png",
-      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8xMjI2MC5wbmc6ZjhkNTE0ZTAxMQ.png",
-      "league": "Super League 1",
-      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzE5Ny5wbmc6NmRkNjc2MDM2Nw.png",
-      "matchTime": 1797703200000,
-      "status": "inprogress",
-      "streams": [
-        {
-          "id": "stream-1",
-          "streamNo": 1,
-          "embedUrl": "",
-          "source": "lola",
-          "hd": true,
-          "language": "Unknown"
-        }
-      ],
-      "streamCount": 1
-    },
-    {
-      "id": "almere-city-fc-vitesse-ZjoxNTUxOTI3OmUxY2MyNjg3NzA",
-      "title": "Almere City FC vs Vitesse",
-      "homeTeam": "Almere City FC",
-      "awayTeam": "Vitesse",
-      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy80MTkucG5nOmUzMzBjOTkwZjA.png",
-      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8yMDAucG5nOjcyMmE4Zjg4ZDU.png",
-      "league": "Eerste Divisie",
-      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzg5LnBuZzpiMjE3MWQwN2Nk.png",
-      "matchTime": 1797706800000,
-      "status": "inprogress",
-      "streams": [
-        {
-          "id": "stream-1",
-          "streamNo": 1,
-          "embedUrl": "",
-          "source": "capo",
-          "hd": true,
-          "language": "Unknown"
-        }
-      ],
-      "streamCount": 1
-    },
-    {
-      "id": "fortuna-sittard-sparta-rotterdam-ZjoxNTUyMjY3OmE4Mzg4NGMzNjE",
-      "title": "Fortuna Sittard vs Sparta Rotterdam",
-      "homeTeam": "Fortuna Sittard",
-      "awayTeam": "Sparta Rotterdam",
-      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8yMDUucG5nOjYyN2U0NWM3MTI.png",
-      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy80MjYucG5nOjA3ZjZmZmFjMDE.png",
-      "league": "Eredivisie",
-      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzg4LnBuZzoxZjBmY2I4MjJj.png",
-      "matchTime": 1797702300000,
-      "status": "inprogress",
-      "streams": [
-        {
-          "id": "stream-1",
-          "streamNo": 1,
-          "embedUrl": "",
-          "source": "lola",
-          "hd": true,
-          "language": "Unknown"
-        },
-        {
-          "id": "stream-2",
-          "streamNo": 2,
-          "embedUrl": "",
-          "source": "PPV",
-          "hd": true,
-          "language": "Unknown"
-        },
-        {
-          "id": "stream-3",
-          "streamNo": 3,
-          "embedUrl": "",
-          "source": "capo",
-          "hd": true,
-          "language": "Unknown"
-        }
-      ],
-      "streamCount": 3
-    },
-    {
-      "id": "real-jaen-juventud-torremolinos-ZjoxNTcxMjYxOjg0N2RmODIwZDM",
-      "title": "Real Ja\u00e9n vs Juventud Torremolinos",
-      "homeTeam": "Real Ja\u00e9n",
-      "awayTeam": "Juventud Torremolinos",
-      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy81Mjc0LnBuZzozYjgxMTBiODVi.png",
-      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8xNTM1OS5wbmc6ZjhlODYyMTIzMw.png",
-      "league": "Primera Divisi\u00f3n RFEF - Group 2",
-      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzQzNi5wbmc6YWRiNWVjMzAwMA.png",
-      "matchTime": 1797702300000,
-      "status": "inprogress",
-      "streams": [
-        {
-          "id": "stream-1",
-          "streamNo": 1,
-          "embedUrl": "",
-          "source": "lola",
-          "hd": true,
-          "language": "Unknown"
-        }
-      ],
-      "streamCount": 1
-    },
-    {
-      "id": "renaissance-berkane-simba-ZjoxNjQ3Njg3OjE1YTdhNzA2MDc",
-      "title": "Renaissance Berkane vs Simba",
-      "homeTeam": "Renaissance Berkane",
-      "awayTeam": "Simba",
-      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy85NjIucG5nOmIzMzNiY2Q0ZTQ.png",
-      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy82NDMyLnBuZzpmMjliOTJhZDg3.png",
-      "league": "CAF Champions League",
-      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzEyLnBuZzo4OTllNDE1Nzhh.png",
-      "matchTime": 1797706800000,
-      "status": "inprogress",
-      "streams": [
-        {
-          "id": "stream-1",
-          "streamNo": 1,
-          "embedUrl": "https://football77.org/embed-v3/?id=ZjoxNjQ3Njg3OjE1YTdhNzA2MDc&source=lola&exp=1797709248&c=80a93ce1b6&t=ba7bf17333",
-          "expiresAt": 1797709248,
-          "source": "lola",
-          "hd": true,
-          "language": "Unknown"
-        },
-        {
-          "id": "stream-2",
-          "streamNo": 2,
-          "embedUrl": "https://football77.org/embed-v3/?id=ZjoxNjQ3Njg3OjE1YTdhNzA2MDc&source=capo&exp=1797709248&c=80a93ce1b6&t=31d715a09c",
-          "expiresAt": 1797709248,
-          "source": "capo",
-          "hd": true,
-          "language": "Unknown"
-        }
-      ],
-      "streamCount": 2
-    },
-    {
-      "id": "maghreb-fes-horoya-ZjoxNjQ3NjkxOmMwMmNmYmU4NWI",
-      "title": "Maghreb F\u00e8s vs Horoya",
-      "homeTeam": "Maghreb F\u00e8s",
-      "awayTeam": "Horoya",
-      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8zNDUzLnBuZzowZTYzMDg3ODQ3.png",
-      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy80NDE3LnBuZzpmOTVjZmVmNDc1.png",
-      "league": "CAF Champions League",
-      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzEyLnBuZzo4OTllNDE1Nzhh.png",
-      "matchTime": 1797706800000,
-      "status": "inprogress",
-      "streams": [
-        {
-          "id": "stream-1",
-          "streamNo": 1,
-          "embedUrl": "https://football77.org/embed-v3/?id=ZjoxNjQ3NjkxOmMwMmNmYmU4NWI&source=lola&exp=1797709248&c=80a93ce1b6&t=853765841d",
-          "expiresAt": 1797709248,
-          "source": "lola",
-          "hd": true,
-          "language": "Unknown"
-        },
-        {
-          "id": "stream-2",
-          "streamNo": 2,
-          "embedUrl": "https://football77.org/embed-v3/?id=ZjoxNjQ3NjkxOmMwMmNmYmU4NWI&source=capo&exp=1797709248&c=80a93ce1b6&t=c3e9fd9093",
-          "expiresAt": 1797709248,
-          "source": "capo",
-          "hd": true,
-          "language": "Unknown"
-        }
-      ],
-      "streamCount": 2
-    },
-    {
-      "id": "durban-city-al-ahli-tripoli-ZjoxNjQ3NzM0OmFiMmVkYmQ3NzY",
-      "title": "Durban City vs Al Ahli Tripoli",
-      "homeTeam": "Durban City",
-      "awayTeam": "Al Ahli Tripoli",
-      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8yNDc1Ny5wbmc6ZWNhMTZmOWJjYg.png",
-      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8xMjQyNC5wbmc6OGQyMTI2NTc2Zg.png",
-      "league": "CAF Confederation Cup",
-      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzIwLnBuZzo0YzExYTBjNGFj.png",
-      "matchTime": 1797706800000,
-      "status": "inprogress",
-      "streams": [
-        {
-          "id": "stream-1",
-          "streamNo": 1,
-          "embedUrl": "",
-          "source": "lola",
-          "hd": true,
-          "language": "Unknown"
-        }
-      ],
-      "streamCount": 1
-    },
-    {
-      "id": "far-rabat-azam-ZjoxNjQ3NzM1Ojg1MTM0NGEyNWY",
-      "title": "FAR Rabat vs Azam",
-      "homeTeam": "FAR Rabat",
-      "awayTeam": "Azam",
-      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy85NjkucG5nOjlhMWY5YWM5ZjA.png",
-      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy84MDU3LnBuZzpmYWRmY2NhOTVj.png",
-      "league": "CAF Confederation Cup",
-      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzIwLnBuZzo0YzExYTBjNGFj.png",
-      "matchTime": 1797706800000,
-      "status": "inprogress",
-      "streams": [
-        {
-          "id": "stream-1",
-          "streamNo": 1,
-          "embedUrl": "",
-          "source": "lola",
-          "hd": true,
-          "language": "Unknown"
-        }
-      ],
-      "streamCount": 1
-    },
-    {
-      "id": "fc-basel-1893-fc-zurich-ZjoxNTU1NDQ5OjEyZmUyNjAwZWQ",
-      "title": "FC Basel 1893 vs FC Zurich",
-      "homeTeam": "FC Basel 1893",
-      "awayTeam": "FC Zurich",
-      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy81NTEucG5nOjNiYzJmY2VjZGU.png",
-      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy83ODMucG5nOjkxYTJhMGJiZmQ.png",
-      "league": "Super League",
-      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzIwNy5wbmc6NGNkYTFhNTA3Yg.png",
-      "matchTime": 1797708600000,
-      "status": "inprogress",
-      "streams": [
-        {
-          "id": "stream-1",
-          "streamNo": 1,
-          "embedUrl": "",
-          "source": "lola",
-          "hd": true,
-          "language": "Unknown"
-        },
-        {
-          "id": "stream-2",
-          "streamNo": 2,
-          "embedUrl": "",
-          "source": "capo",
-          "hd": true,
-          "language": "Unknown"
-        }
-      ],
-      "streamCount": 2
-    },
-    {
-      "id": "cacereno-cd-coria-ZjoxNTcwODc4Ojk5OGEzYWY2ZTM",
-      "title": "Cacere\u00f1o vs CD Coria",
-      "homeTeam": "Cacere\u00f1o",
-      "awayTeam": "CD Coria",
-      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy85Mzg0LnBuZzo5YWRlNDJlNmEx.png",
-      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy85ODI3LnBuZzo3NzcxNTRkN2I0.png",
-      "league": "Primera Divisi\u00f3n RFEF - Group 1",
-      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzQzNS5wbmc6YmUyZGJmMDNiMQ.png",
-      "matchTime": 1797702300000,
-      "status": "inprogress",
-      "streams": [
-        {
-          "id": "stream-1",
-          "streamNo": 1,
-          "embedUrl": "",
-          "source": "lola",
-          "hd": true,
-          "language": "Unknown"
-        }
-      ],
-      "streamCount": 1
-    },
-    {
-      "id": "cultural-leonesa-real-aviles-ZjoxNTcwODc5OmJmNWNkOTJkNzA",
-      "title": "Cultural Leonesa vs Real Avil\u00e9s",
-      "homeTeam": "Cultural Leonesa",
-      "awayTeam": "Real Avil\u00e9s",
-      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy83MjUucG5nOjMyZTZkNGYzNjk.png",
-      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy85NjMyLnBuZzo3MTlmYjY4ZWI2.png",
-      "league": "Primera Divisi\u00f3n RFEF - Group 1",
-      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzQzNS5wbmc6YmUyZGJmMDNiMQ.png",
-      "matchTime": 1797702300000,
-      "status": "inprogress",
-      "streams": [
-        {
-          "id": "stream-1",
-          "streamNo": 1,
-          "embedUrl": "",
-          "source": "lola",
-          "hd": true,
-          "language": "Unknown"
-        }
-      ],
-      "streamCount": 1
-    },
-    {
-      "id": "ud-ourense-deportivo-la-coruna-ii-ZjoxNTcwODg1OmUyMWRlNDM2NDM",
-      "title": "UD Ourense vs Deportivo La Coru\u00f1a II",
-      "homeTeam": "UD Ourense",
-      "awayTeam": "Deportivo La Coru\u00f1a II",
-      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy85NjE3LnBuZzo3NTQ2ZTc2NWU5.png",
-      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy85NjEwLnBuZzowYTk0OWY1ZjJh.png",
-      "league": "Primera Divisi\u00f3n RFEF - Group 1",
-      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzQzNS5wbmc6YmUyZGJmMDNiMQ.png",
-      "matchTime": 1797702300000,
-      "status": "inprogress",
-      "streams": [
-        {
-          "id": "stream-1",
-          "streamNo": 1,
-          "embedUrl": "",
-          "source": "lola",
-          "hd": true,
-          "language": "Unknown"
-        }
-      ],
-      "streamCount": 1
-    },
-    {
-      "id": "alverca-gil-vicente-ZjoxNTc1NTcyOmUxYjg0ZDJkNTM",
-      "title": "Alverca vs GIL Vicente",
-      "homeTeam": "Alverca",
-      "awayTeam": "GIL Vicente",
-      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy80NzI0LnBuZzplZTk5OGViNWFl.png",
-      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy83NjIucG5nOjM0ZjYyM2UzMGY.png",
-      "league": "Primeira Liga",
-      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzk0LnBuZzpmN2E4MGUzYmE5.png",
-      "matchTime": 1797703200000,
-      "status": "inprogress",
-      "streams": [
-        {
-          "id": "stream-1",
-          "streamNo": 1,
-          "embedUrl": "",
-          "source": "lola",
-          "hd": true,
-          "language": "Unknown"
-        },
-        {
-          "id": "stream-2",
-          "streamNo": 2,
-          "embedUrl": "",
-          "source": "capo",
-          "hd": true,
-          "language": "Unknown"
-        }
-      ],
-      "streamCount": 2
-    },
-    {
-      "id": "vfl-bochum-1-fc-magdeburg-ZjoxNTc2MjY5OmVhMTM5ZDkxMGM",
-      "title": "VfL Bochum vs 1. FC Magdeburg",
-      "homeTeam": "VfL Bochum",
-      "awayTeam": "1. FC Magdeburg",
-      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8xNzYucG5nOjc0ZmJlYThlYTg.png",
-      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8xNzkucG5nOjQ5YzEyZjViYmE.png",
-      "league": "2. Bundesliga",
-      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzc5LnBuZzoxYzJiMzIwZWU1.png",
-      "matchTime": 1797708600000,
-      "status": "inprogress",
-      "streams": [
-        {
-          "id": "stream-1",
-          "streamNo": 1,
-          "embedUrl": "",
-          "source": "lola",
-          "hd": true,
-          "language": "Unknown"
-        },
-        {
-          "id": "stream-2",
-          "streamNo": 2,
-          "embedUrl": "",
-          "source": "capo",
-          "hd": true,
-          "language": "Unknown"
-        }
-      ],
-      "streamCount": 2
     },
     {
       "id": "nk-varazdin-nk-lokomotiva-zagreb-ZjoxNTQ4NTg2OmNjNjczNGZkZDg",
@@ -947,6 +496,20 @@
       "league": "Serie B",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzEzNi5wbmc6OGE1YjIxNTQ2OA.png",
       "matchTime": 1797696900000,
+      "status": "finished",
+      "streams": [],
+      "streamCount": 0
+    },
+    {
+      "id": "ascoli-modena-ZjoxNjAxNjYzOmZjZGNjN2IyMWY",
+      "title": "Ascoli vs Modena",
+      "homeTeam": "Ascoli",
+      "awayTeam": "Modena",
+      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy81MDcucG5nOjg0OWYxYmViNWQ.png",
+      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy84OTkucG5nOjQ2NDg1Nzg3NmY.png",
+      "league": "Serie B",
+      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzEzNi5wbmc6OGE1YjIxNTQ2OA.png",
+      "matchTime": 1797705000000,
       "status": "finished",
       "streams": [],
       "streamCount": 0
@@ -1157,7 +720,7 @@
       "league": "Coupe de France",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzY2LnBuZzplOWQ4MGRlNDk5.png",
       "matchTime": 1797710400000,
-      "status": "notstarted",
+      "status": "finished",
       "streams": [],
       "streamCount": 0
     },
@@ -1353,7 +916,7 @@
       "league": "Jupiler Pro League",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzE0NC5wbmc6NDc0NjQ4YWFmMg.png",
       "matchTime": 1797709500000,
-      "status": "notstarted",
+      "status": "finished",
       "streams": [],
       "streamCount": 0
     },
@@ -1367,7 +930,7 @@
       "league": "Jupiler Pro League",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzE0NC5wbmc6NDc0NjQ4YWFmMg.png",
       "matchTime": 1797709500000,
-      "status": "notstarted",
+      "status": "finished",
       "streams": [],
       "streamCount": 0
     },
@@ -1395,6 +958,20 @@
       "league": "Challenger Pro League",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzE0NS5wbmc6MjI2MDMyMjFmMw.png",
       "matchTime": 1797692400000,
+      "status": "finished",
+      "streams": [],
+      "streamCount": 0
+    },
+    {
+      "id": "club-brugge-ii-francs-borains-ZjoxNTU5MjI2OjAxZTZkNWJjMzg",
+      "title": "Club Brugge II vs Francs Borains",
+      "homeTeam": "Club Brugge II",
+      "awayTeam": "Francs Borains",
+      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8xNDEzMC5wbmc6MTZiMzUxZTdlMA.png",
+      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy81ODA1LnBuZzpmYmFlNTE1ZGI0.png",
+      "league": "Challenger Pro League",
+      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzE0NS5wbmc6MjI2MDMyMjFmMw.png",
+      "matchTime": 1797706800000,
       "status": "finished",
       "streams": [],
       "streamCount": 0
@@ -1778,6 +1355,20 @@
       "streamCount": 0
     },
     {
+      "id": "terrassa-utebo-ZjoxNTcyNDc5OjAyOWNlYTZhOTY",
+      "title": "Terrassa vs Utebo",
+      "homeTeam": "Terrassa",
+      "awayTeam": "Utebo",
+      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy85NjgxLnBuZzozNjRkNTBlODVk.png",
+      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy85ODkxLnBuZzplZDQzZjYwZTI2.png",
+      "league": "Segunda Divisi\u00f3n RFEF - Group 2",
+      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzg3Ni5wbmc6ZmEzNWUxNDU0OA.png",
+      "matchTime": 1797703200000,
+      "status": "finished",
+      "streams": [],
+      "streamCount": 0
+    },
+    {
       "id": "afc-telford-united-worksop-town-ZjoxNTg3OTU3OmEyZGMyMDEzYmI",
       "title": "AFC Telford United vs Worksop Town",
       "homeTeam": "AFC Telford United",
@@ -1946,6 +1537,20 @@
       "streamCount": 0
     },
     {
+      "id": "af-elbasani-teuta-durres-ZjoxNTkwMTIwOjVmYzhhMjgwZWE",
+      "title": "AF Elbasani vs Teuta Durr\u00ebs",
+      "homeTeam": "AF Elbasani",
+      "awayTeam": "Teuta Durr\u00ebs",
+      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8yMDQwNi5wbmc6MDU1ZDZiOTU2YQ.png",
+      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8zMzIwLnBuZzoxNDg1NTI5ZTdi.png",
+      "league": "Superliga",
+      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzMxMC5wbmc6ODMwMzY3ZDQ5MQ.png",
+      "matchTime": 1797701400000,
+      "status": "finished",
+      "streams": [],
+      "streamCount": 0
+    },
+    {
       "id": "volos-nfc-levadiakos-ZjoxNTkzMzkzOmNkYmUwYzNiYzY",
       "title": "Volos NFC vs Levadiakos",
       "homeTeam": "Volos NFC",
@@ -1969,6 +1574,20 @@
       "league": "Super League 1",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzE5Ny5wbmc6NmRkNjc2MDM2Nw.png",
       "matchTime": 1797701400000,
+      "status": "finished",
+      "streams": [],
+      "streamCount": 0
+    },
+    {
+      "id": "kifisia-atromitos-ZjoxNTkzMzg5OmU4ZjhjZTIyZjU",
+      "title": "Kifisia vs Atromitos",
+      "homeTeam": "Kifisia",
+      "awayTeam": "Atromitos",
+      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy81MDUwLnBuZzphOTIyMTgzZGEw.png",
+      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8xMjI2MC5wbmc6ZjhkNTE0ZTAxMQ.png",
+      "league": "Super League 1",
+      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzE5Ny5wbmc6NmRkNjc2MDM2Nw.png",
+      "matchTime": 1797703200000,
       "status": "finished",
       "streams": [],
       "streamCount": 0
@@ -2193,7 +1812,7 @@
       "league": "1a Divis\u00e3o - Women",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzk0OC5wbmc6MzAyMGZhZDgyZA.png",
       "matchTime": 1797710400000,
-      "status": "notstarted",
+      "status": "finished",
       "streams": [],
       "streamCount": 0
     },
@@ -2277,7 +1896,7 @@
       "league": "Segunda Divisi\u00f3n",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzE0MS5wbmc6NmYxZjBkNDMwYw.png",
       "matchTime": 1797710400000,
-      "status": "notstarted",
+      "status": "finished",
       "streams": [],
       "streamCount": 0
     },
@@ -2291,6 +1910,20 @@
       "league": "Eerste Divisie",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzg5LnBuZzpiMjE3MWQwN2Nk.png",
       "matchTime": 1797694200000,
+      "status": "finished",
+      "streams": [],
+      "streamCount": 0
+    },
+    {
+      "id": "almere-city-fc-vitesse-ZjoxNTUxOTI3OmUxY2MyNjg3NzA",
+      "title": "Almere City FC vs Vitesse",
+      "homeTeam": "Almere City FC",
+      "awayTeam": "Vitesse",
+      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy80MTkucG5nOmUzMzBjOTkwZjA.png",
+      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8yMDAucG5nOjcyMmE4Zjg4ZDU.png",
+      "league": "Eerste Divisie",
+      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzg5LnBuZzpiMjE3MWQwN2Nk.png",
+      "matchTime": 1797706800000,
       "status": "finished",
       "streams": [],
       "streamCount": 0
@@ -2310,6 +1943,20 @@
       "streamCount": 0
     },
     {
+      "id": "fortuna-sittard-sparta-rotterdam-ZjoxNTUyMjY3OmE4Mzg4NGMzNjE",
+      "title": "Fortuna Sittard vs Sparta Rotterdam",
+      "homeTeam": "Fortuna Sittard",
+      "awayTeam": "Sparta Rotterdam",
+      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8yMDUucG5nOjYyN2U0NWM3MTI.png",
+      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy80MjYucG5nOjA3ZjZmZmFjMDE.png",
+      "league": "Eredivisie",
+      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzg4LnBuZzoxZjBmY2I4MjJj.png",
+      "matchTime": 1797702300000,
+      "status": "finished",
+      "streams": [],
+      "streamCount": 0
+    },
+    {
       "id": "utrecht-heerenveen-ZjoxNTUyMjY5OmM0Zjk1MDE2Yjk",
       "title": "Utrecht vs Heerenveen",
       "homeTeam": "Utrecht",
@@ -2319,7 +1966,7 @@
       "league": "Eredivisie",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzg4LnBuZzoxZjBmY2I4MjJj.png",
       "matchTime": 1797710400000,
-      "status": "notstarted",
+      "status": "finished",
       "streams": [],
       "streamCount": 0
     },
@@ -2347,6 +1994,20 @@
       "league": "Primera Divisi\u00f3n RFEF - Group 2",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzQzNi5wbmc6YWRiNWVjMzAwMA.png",
       "matchTime": 1797694200000,
+      "status": "finished",
+      "streams": [],
+      "streamCount": 0
+    },
+    {
+      "id": "real-jaen-juventud-torremolinos-ZjoxNTcxMjYxOjg0N2RmODIwZDM",
+      "title": "Real Ja\u00e9n vs Juventud Torremolinos",
+      "homeTeam": "Real Ja\u00e9n",
+      "awayTeam": "Juventud Torremolinos",
+      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy81Mjc0LnBuZzozYjgxMTBiODVi.png",
+      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8xNTM1OS5wbmc6ZjhlODYyMTIzMw.png",
+      "league": "Primera Divisi\u00f3n RFEF - Group 2",
+      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzQzNi5wbmc6YWRiNWVjMzAwMA.png",
+      "matchTime": 1797702300000,
       "status": "finished",
       "streams": [],
       "streamCount": 0
@@ -2534,6 +2195,34 @@
       "streamCount": 0
     },
     {
+      "id": "renaissance-berkane-simba-ZjoxNjQ3Njg3OjE1YTdhNzA2MDc",
+      "title": "Renaissance Berkane vs Simba",
+      "homeTeam": "Renaissance Berkane",
+      "awayTeam": "Simba",
+      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy85NjIucG5nOmIzMzNiY2Q0ZTQ.png",
+      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy82NDMyLnBuZzpmMjliOTJhZDg3.png",
+      "league": "CAF Champions League",
+      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzEyLnBuZzo4OTllNDE1Nzhh.png",
+      "matchTime": 1797706800000,
+      "status": "finished",
+      "streams": [],
+      "streamCount": 0
+    },
+    {
+      "id": "maghreb-fes-horoya-ZjoxNjQ3NjkxOmMwMmNmYmU4NWI",
+      "title": "Maghreb F\u00e8s vs Horoya",
+      "homeTeam": "Maghreb F\u00e8s",
+      "awayTeam": "Horoya",
+      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8zNDUzLnBuZzowZTYzMDg3ODQ3.png",
+      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy80NDE3LnBuZzpmOTVjZmVmNDc1.png",
+      "league": "CAF Champions League",
+      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzEyLnBuZzo4OTllNDE1Nzhh.png",
+      "matchTime": 1797706800000,
+      "status": "finished",
+      "streams": [],
+      "streamCount": 0
+    },
+    {
       "id": "1-de-agosto-asc-kara-ZjoxNjQ3NzM2OjkzZGY4N2JlYjM",
       "title": "1\u00ba de Agosto vs ASC Kara",
       "homeTeam": "1\u00ba de Agosto",
@@ -2543,6 +2232,34 @@
       "league": "CAF Confederation Cup",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzIwLnBuZzo0YzExYTBjNGFj.png",
       "matchTime": 1797696000000,
+      "status": "finished",
+      "streams": [],
+      "streamCount": 0
+    },
+    {
+      "id": "durban-city-al-ahli-tripoli-ZjoxNjQ3NzM0OmFiMmVkYmQ3NzY",
+      "title": "Durban City vs Al Ahli Tripoli",
+      "homeTeam": "Durban City",
+      "awayTeam": "Al Ahli Tripoli",
+      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8yNDc1Ny5wbmc6ZWNhMTZmOWJjYg.png",
+      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8xMjQyNC5wbmc6OGQyMTI2NTc2Zg.png",
+      "league": "CAF Confederation Cup",
+      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzIwLnBuZzo0YzExYTBjNGFj.png",
+      "matchTime": 1797706800000,
+      "status": "finished",
+      "streams": [],
+      "streamCount": 0
+    },
+    {
+      "id": "far-rabat-azam-ZjoxNjQ3NzM1Ojg1MTM0NGEyNWY",
+      "title": "FAR Rabat vs Azam",
+      "homeTeam": "FAR Rabat",
+      "awayTeam": "Azam",
+      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy85NjkucG5nOjlhMWY5YWM5ZjA.png",
+      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy84MDU3LnBuZzpmYWRmY2NhOTVj.png",
+      "league": "CAF Confederation Cup",
+      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzIwLnBuZzo0YzExYTBjNGFj.png",
+      "matchTime": 1797706800000,
       "status": "finished",
       "streams": [],
       "streamCount": 0
@@ -2772,6 +2489,20 @@
       "streamCount": 0
     },
     {
+      "id": "fc-basel-1893-fc-zurich-ZjoxNTU1NDQ5OjEyZmUyNjAwZWQ",
+      "title": "FC Basel 1893 vs FC Zurich",
+      "homeTeam": "FC Basel 1893",
+      "awayTeam": "FC Zurich",
+      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy81NTEucG5nOjNiYzJmY2VjZGU.png",
+      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy83ODMucG5nOjkxYTJhMGJiZmQ.png",
+      "league": "Super League",
+      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzIwNy5wbmc6NGNkYTFhNTA3Yg.png",
+      "matchTime": 1797708600000,
+      "status": "canceled",
+      "streams": [],
+      "streamCount": 0
+    },
+    {
       "id": "strasbourg-w-paris-saint-germain-w-ZjoxNTgwOTY1OmI4NDYxYTczMGI",
       "title": "Strasbourg W vs Paris Saint Germain W",
       "homeTeam": "Strasbourg W",
@@ -2837,7 +2568,7 @@
       "league": "Feminine Division 1",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzY0LnBuZzpiMDgzNWUxNDlh.png",
       "matchTime": 1797710400000,
-      "status": "notstarted",
+      "status": "finished",
       "streams": [],
       "streamCount": 0
     },
@@ -2893,7 +2624,49 @@
       "league": "National League",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzQzLnBuZzoxZDdlYzE1ZmYx.png",
       "matchTime": 1797709500000,
-      "status": "notstarted",
+      "status": "finished",
+      "streams": [],
+      "streamCount": 0
+    },
+    {
+      "id": "cacereno-cd-coria-ZjoxNTcwODc4Ojk5OGEzYWY2ZTM",
+      "title": "Cacere\u00f1o vs CD Coria",
+      "homeTeam": "Cacere\u00f1o",
+      "awayTeam": "CD Coria",
+      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy85Mzg0LnBuZzo5YWRlNDJlNmEx.png",
+      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy85ODI3LnBuZzo3NzcxNTRkN2I0.png",
+      "league": "Primera Divisi\u00f3n RFEF - Group 1",
+      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzQzNS5wbmc6YmUyZGJmMDNiMQ.png",
+      "matchTime": 1797702300000,
+      "status": "finished",
+      "streams": [],
+      "streamCount": 0
+    },
+    {
+      "id": "cultural-leonesa-real-aviles-ZjoxNTcwODc5OmJmNWNkOTJkNzA",
+      "title": "Cultural Leonesa vs Real Avil\u00e9s",
+      "homeTeam": "Cultural Leonesa",
+      "awayTeam": "Real Avil\u00e9s",
+      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy83MjUucG5nOjMyZTZkNGYzNjk.png",
+      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy85NjMyLnBuZzo3MTlmYjY4ZWI2.png",
+      "league": "Primera Divisi\u00f3n RFEF - Group 1",
+      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzQzNS5wbmc6YmUyZGJmMDNiMQ.png",
+      "matchTime": 1797702300000,
+      "status": "finished",
+      "streams": [],
+      "streamCount": 0
+    },
+    {
+      "id": "ud-ourense-deportivo-la-coruna-ii-ZjoxNTcwODg1OmUyMWRlNDM2NDM",
+      "title": "UD Ourense vs Deportivo La Coru\u00f1a II",
+      "homeTeam": "UD Ourense",
+      "awayTeam": "Deportivo La Coru\u00f1a II",
+      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy85NjE3LnBuZzo3NTQ2ZTc2NWU5.png",
+      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy85NjEwLnBuZzowYTk0OWY1ZjJh.png",
+      "league": "Primera Divisi\u00f3n RFEF - Group 1",
+      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzQzNS5wbmc6YmUyZGJmMDNiMQ.png",
+      "matchTime": 1797702300000,
+      "status": "finished",
       "streams": [],
       "streamCount": 0
     },
@@ -2907,7 +2680,21 @@
       "league": "Primera Divisi\u00f3n RFEF - Group 1",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzQzNS5wbmc6YmUyZGJmMDNiMQ.png",
       "matchTime": 1797710400000,
-      "status": "notstarted",
+      "status": "finished",
+      "streams": [],
+      "streamCount": 0
+    },
+    {
+      "id": "alverca-gil-vicente-ZjoxNTc1NTcyOmUxYjg0ZDJkNTM",
+      "title": "Alverca vs GIL Vicente",
+      "homeTeam": "Alverca",
+      "awayTeam": "GIL Vicente",
+      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy80NzI0LnBuZzplZTk5OGViNWFl.png",
+      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy83NjIucG5nOjM0ZjYyM2UzMGY.png",
+      "league": "Primeira Liga",
+      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzk0LnBuZzpmN2E4MGUzYmE5.png",
+      "matchTime": 1797703200000,
+      "status": "finished",
       "streams": [],
       "streamCount": 0
     },
@@ -2921,21 +2708,21 @@
       "league": "Primeira Liga",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzk0LnBuZzpmN2E4MGUzYmE5.png",
       "matchTime": 1797712200000,
-      "status": "notstarted",
+      "status": "finished",
       "streams": [],
       "streamCount": 0
     },
     {
-      "id": "deportivo-madryn-colon-santa-fe-ZjoxNjU0NDgyOjQ2YzVjY2I1Njk",
-      "title": "Deportivo Madryn vs Colon Santa Fe",
-      "homeTeam": "Deportivo Madryn",
-      "awayTeam": "Colon Santa Fe",
-      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8xOTI5LnBuZzo2ZDU5MmVmMzY1.png",
-      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy80NDgucG5nOjVkYjJiM2U2MjE.png",
-      "league": "Primera Nacional",
-      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzEyOS5wbmc6ODMyNmViZmFmNw.png",
-      "matchTime": 1797712200000,
-      "status": "notstarted",
+      "id": "vfl-bochum-1-fc-magdeburg-ZjoxNTc2MjY5OmVhMTM5ZDkxMGM",
+      "title": "VfL Bochum vs 1. FC Magdeburg",
+      "homeTeam": "VfL Bochum",
+      "awayTeam": "1. FC Magdeburg",
+      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8xNzYucG5nOjc0ZmJlYThlYTg.png",
+      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8xNzkucG5nOjQ5YzEyZjViYmE.png",
+      "league": "2. Bundesliga",
+      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzc5LnBuZzoxYzJiMzIwZWU1.png",
+      "matchTime": 1797708600000,
+      "status": "finished",
       "streams": [],
       "streamCount": 0
     },
