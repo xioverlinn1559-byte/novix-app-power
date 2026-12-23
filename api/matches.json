@@ -1,20 +1,6 @@
 {
-  "updatedAt": "2026-12-23T07:53:18.517008+00:00",
+  "updatedAt": "2026-12-23T15:24:45.108591+00:00",
   "matches": [
-    {
-      "id": "reyady-abaseya-al-ansar-ZjoxNjQyMDM4OjI3YjdmNWIxOTQ",
-      "title": "Reyady Abaseya vs Al Ansar",
-      "homeTeam": "Reyady Abaseya",
-      "awayTeam": "Al Ansar",
-      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8yMjgxMi5wbmc6YWM3ZGI4ZTkwNw.png",
-      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy80NTY5LnBuZzplZGUwYzc2YzAw.png",
-      "league": "Premier League",
-      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzM5MC5wbmc6ZjFmMTE2YTAwYw.png",
-      "matchTime": 1798028100000,
-      "status": "notstarted",
-      "streams": [],
-      "streamCount": 0
-    },
     {
       "id": "al-masry-el-gouna-fc-ZjoxNjEyMzEzOjQwYjMwZmM3NTE",
       "title": "AL Masry vs El Gouna FC",
@@ -25,7 +11,30 @@
       "league": "Premier League",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzIzMy5wbmc6YTEyYzMxZDRjOQ.png",
       "matchTime": 1798038000000,
-      "status": "notstarted",
+      "status": "inprogress",
+      "streams": [
+        {
+          "id": "stream-1",
+          "streamNo": 1,
+          "embedUrl": "",
+          "source": "lola",
+          "hd": true,
+          "language": "Unknown"
+        }
+      ],
+      "streamCount": 1
+    },
+    {
+      "id": "reyady-abaseya-al-ansar-ZjoxNjQyMDM4OjI3YjdmNWIxOTQ",
+      "title": "Reyady Abaseya vs Al Ansar",
+      "homeTeam": "Reyady Abaseya",
+      "awayTeam": "Al Ansar",
+      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8yMjgxMi5wbmc6YWM3ZGI4ZTkwNw.png",
+      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy80NTY5LnBuZzplZGUwYzc2YzAw.png",
+      "league": "Premier League",
+      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzM5MC5wbmc6ZjFmMTE2YTAwYw.png",
+      "matchTime": 1798028100000,
+      "status": "finished",
       "streams": [],
       "streamCount": 0
     },
@@ -114,6 +123,98 @@
       "streamCount": 0
     },
     {
+      "id": "fatih-karagumruk-rizespor-ZjoxNjU0NDA1OmY3NmY2ZTk2MDc",
+      "title": "Fatih Karag\u00fcmr\u00fck vs Rizespor",
+      "homeTeam": "Fatih Karag\u00fcmr\u00fck",
+      "awayTeam": "Rizespor",
+      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8zNTg5LnBuZzo0OTk5NGI4NzNl.png",
+      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8xMDA3LnBuZzo3Njg5MTYyOWVk.png",
+      "league": "T\u00fcrkiye Kupas\u0131",
+      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzIwNi5wbmc6MTljZDVmMjg4MQ.png",
+      "matchTime": 1798034400000,
+      "status": "inprogress",
+      "streams": [
+        {
+          "id": "stream-1",
+          "streamNo": 1,
+          "embedUrl": "",
+          "source": "lola",
+          "hd": true,
+          "language": "Unknown"
+        }
+      ],
+      "streamCount": 1
+    },
+    {
+      "id": "hajer-damac-ZjoxNjA0MTA3OjBlNjUzOGI2MGM",
+      "title": "Hajer vs Damac",
+      "homeTeam": "Hajer",
+      "awayTeam": "Damac",
+      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8yOTQ4LnBuZzo0N2ZhODFhODE3.png",
+      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8yOTU2LnBuZzo5MmMxYjYwMzU4.png",
+      "league": "Division 1",
+      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzMwOC5wbmc6NjQyYjg4NmE1YQ.png",
+      "matchTime": 1798036500000,
+      "status": "inprogress",
+      "streams": [
+        {
+          "id": "stream-1",
+          "streamNo": 1,
+          "embedUrl": "",
+          "source": "lola",
+          "hd": true,
+          "language": "Unknown"
+        }
+      ],
+      "streamCount": 1
+    },
+    {
+      "id": "kifisia-kalamata-ZjoxNjU0MTgxOjVmNWE0MzcxMDk",
+      "title": "Kifisia vs Kalamata",
+      "homeTeam": "Kifisia",
+      "awayTeam": "Kalamata",
+      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy81MDUwLnBuZzphOTIyMTgzZGEw.png",
+      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy81MDQ2LnBuZzozMDFhZDZiZmQ2.png",
+      "league": "Cup",
+      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzE5OS5wbmc6NDUxNDEwNDEwMg.png",
+      "matchTime": 1798038000000,
+      "status": "inprogress",
+      "streams": [
+        {
+          "id": "stream-1",
+          "streamNo": 1,
+          "embedUrl": "",
+          "source": "lola",
+          "hd": true,
+          "language": "Unknown"
+        }
+      ],
+      "streamCount": 1
+    },
+    {
+      "id": "ofi-asteras-tripolis-ZjoxNjU0MTgyOjUwZDhhYmYzMjc",
+      "title": "OFI vs Asteras Tripolis",
+      "homeTeam": "OFI",
+      "awayTeam": "Asteras Tripolis",
+      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8xMTI0LnBuZzowNTZkNjg3ZGZk.png",
+      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy85NTUucG5nOmI0ZWJhNzI4NTY.png",
+      "league": "Cup",
+      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzE5OS5wbmc6NDUxNDEwNDEwMg.png",
+      "matchTime": 1798038000000,
+      "status": "inprogress",
+      "streams": [
+        {
+          "id": "stream-1",
+          "streamNo": 1,
+          "embedUrl": "",
+          "source": "lola",
+          "hd": true,
+          "language": "Unknown"
+        }
+      ],
+      "streamCount": 1
+    },
+    {
       "id": "america-w-monterrey-w-ZjoxNjU3NjUzOjkwY2UwOTQwZTE",
       "title": "Am\u00e9rica W vs Monterrey W",
       "homeTeam": "Am\u00e9rica W",
@@ -137,7 +238,7 @@
       "league": "Liga 1",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzI3NC5wbmc6ZjBjYzA2YmU1MQ.png",
       "matchTime": 1798014600000,
-      "status": "notstarted",
+      "status": "finished",
       "streams": [],
       "streamCount": 0
     },
@@ -151,7 +252,7 @@
       "league": "Liga 1",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzI3NC5wbmc6ZjBjYzA2YmU1MQ.png",
       "matchTime": 1798027200000,
-      "status": "notstarted",
+      "status": "finished",
       "streams": [],
       "streamCount": 0
     },
@@ -165,7 +266,7 @@
       "league": "Emperor Cup",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzEwMi5wbmc6MmJkYzg1OTZhMQ.png",
       "matchTime": 1798018200000,
-      "status": "notstarted",
+      "status": "finished",
       "streams": [],
       "streamCount": 0
     },
@@ -179,7 +280,7 @@
       "league": "Emperor Cup",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzEwMi5wbmc6MmJkYzg1OTZhMQ.png",
       "matchTime": 1798018200000,
-      "status": "notstarted",
+      "status": "finished",
       "streams": [],
       "streamCount": 0
     },
@@ -193,7 +294,7 @@
       "league": "Emperor Cup",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzEwMi5wbmc6MmJkYzg1OTZhMQ.png",
       "matchTime": 1798020000000,
-      "status": "notstarted",
+      "status": "finished",
       "streams": [],
       "streamCount": 0
     },
@@ -207,7 +308,7 @@
       "league": "Emperor Cup",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzEwMi5wbmc6MmJkYzg1OTZhMQ.png",
       "matchTime": 1798020000000,
-      "status": "notstarted",
+      "status": "finished",
       "streams": [],
       "streamCount": 0
     },
@@ -221,7 +322,7 @@
       "league": "Birinci Dasta",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzQxOC5wbmc6Yzc0ODVlYjgwNg.png",
       "matchTime": 1798020000000,
-      "status": "notstarted",
+      "status": "finished",
       "streams": [],
       "streamCount": 0
     },
@@ -235,7 +336,7 @@
       "league": "T\u00fcrkiye Kupas\u0131",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzIwNi5wbmc6MTljZDVmMjg4MQ.png",
       "matchTime": 1798020000000,
-      "status": "notstarted",
+      "status": "finished",
       "streams": [],
       "streamCount": 0
     },
@@ -249,7 +350,7 @@
       "league": "T\u00fcrkiye Kupas\u0131",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzIwNi5wbmc6MTljZDVmMjg4MQ.png",
       "matchTime": 1798027200000,
-      "status": "notstarted",
+      "status": "finished",
       "streams": [],
       "streamCount": 0
     },
@@ -263,21 +364,7 @@
       "league": "T\u00fcrkiye Kupas\u0131",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzIwNi5wbmc6MTljZDVmMjg4MQ.png",
       "matchTime": 1798030800000,
-      "status": "notstarted",
-      "streams": [],
-      "streamCount": 0
-    },
-    {
-      "id": "fatih-karagumruk-rizespor-ZjoxNjU0NDA1OmY3NmY2ZTk2MDc",
-      "title": "Fatih Karag\u00fcmr\u00fck vs Rizespor",
-      "homeTeam": "Fatih Karag\u00fcmr\u00fck",
-      "awayTeam": "Rizespor",
-      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8zNTg5LnBuZzo0OTk5NGI4NzNl.png",
-      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8xMDA3LnBuZzo3Njg5MTYyOWVk.png",
-      "league": "T\u00fcrkiye Kupas\u0131",
-      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzIwNi5wbmc6MTljZDVmMjg4MQ.png",
-      "matchTime": 1798034400000,
-      "status": "notstarted",
+      "status": "finished",
       "streams": [],
       "streamCount": 0
     },
@@ -319,7 +406,7 @@
       "league": "Thai League 1",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzI5Ni5wbmc6NjlhMGYyNjdmOQ.png",
       "matchTime": 1798023600000,
-      "status": "notstarted",
+      "status": "finished",
       "streams": [],
       "streamCount": 0
     },
@@ -333,7 +420,7 @@
       "league": "Thai League 1",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzI5Ni5wbmc6NjlhMGYyNjdmOQ.png",
       "matchTime": 1798025400000,
-      "status": "notstarted",
+      "status": "finished",
       "streams": [],
       "streamCount": 0
     },
@@ -347,7 +434,7 @@
       "league": "Thai League 1",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzI5Ni5wbmc6NjlhMGYyNjdmOQ.png",
       "matchTime": 1798027200000,
-      "status": "notstarted",
+      "status": "finished",
       "streams": [],
       "streamCount": 0
     },
@@ -361,7 +448,7 @@
       "league": "Super League",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzI3OC5wbmc6MDc3YmM5OTIyZg.png",
       "matchTime": 1798028100000,
-      "status": "notstarted",
+      "status": "finished",
       "streams": [],
       "streamCount": 0
     },
@@ -375,7 +462,7 @@
       "league": "Super League",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzI3OC5wbmc6MDc3YmM5OTIyZg.png",
       "matchTime": 1798030800000,
-      "status": "notstarted",
+      "status": "finished",
       "streams": [],
       "streamCount": 0
     },
@@ -389,7 +476,7 @@
       "league": "Division 1",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzMwOC5wbmc6NjQyYjg4NmE1YQ.png",
       "matchTime": 1798028400000,
-      "status": "notstarted",
+      "status": "finished",
       "streams": [],
       "streamCount": 0
     },
@@ -403,21 +490,7 @@
       "league": "Division 1",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzMwOC5wbmc6NjQyYjg4NmE1YQ.png",
       "matchTime": 1798028700000,
-      "status": "notstarted",
-      "streams": [],
-      "streamCount": 0
-    },
-    {
-      "id": "hajer-damac-ZjoxNjA0MTA3OjBlNjUzOGI2MGM",
-      "title": "Hajer vs Damac",
-      "homeTeam": "Hajer",
-      "awayTeam": "Damac",
-      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8yOTQ4LnBuZzo0N2ZhODFhODE3.png",
-      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8yOTU2LnBuZzo5MmMxYjYwMzU4.png",
-      "league": "Division 1",
-      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzMwOC5wbmc6NjQyYjg4NmE1YQ.png",
-      "matchTime": 1798036500000,
-      "status": "notstarted",
+      "status": "finished",
       "streams": [],
       "streamCount": 0
     },
@@ -431,7 +504,21 @@
       "league": "Superliga",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzMxMC5wbmc6ODMwMzY3ZDQ5MQ.png",
       "matchTime": 1798029000000,
-      "status": "notstarted",
+      "status": "finished",
+      "streams": [],
+      "streamCount": 0
+    },
+    {
+      "id": "partizani-af-elbasani-ZjoxNTkwMTI3OjkzMmFhZDJjMWU",
+      "title": "Partizani vs AF Elbasani",
+      "homeTeam": "Partizani",
+      "awayTeam": "AF Elbasani",
+      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy83MDgucG5nOjFhODQ0YTIxZDI.png",
+      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8yMDQwNi5wbmc6MDU1ZDZiOTU2YQ.png",
+      "league": "Superliga",
+      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzMxMC5wbmc6ODMwMzY3ZDQ5MQ.png",
+      "matchTime": 1798029000000,
+      "status": "finished",
       "streams": [],
       "streamCount": 0
     },
@@ -459,7 +546,7 @@
       "league": "1st Division",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzMxMS5wbmc6Y2IwZjM5Y2M0OQ.png",
       "matchTime": 1798029000000,
-      "status": "notstarted",
+      "status": "finished",
       "streams": [],
       "streamCount": 0
     },
@@ -473,7 +560,7 @@
       "league": "Pro League",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzMwMS5wbmc6N2E5ZGE2NDI0Mg.png",
       "matchTime": 1798030200000,
-      "status": "notstarted",
+      "status": "finished",
       "streams": [],
       "streamCount": 0
     },
@@ -487,7 +574,7 @@
       "league": "Pro League",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzMwMS5wbmc6N2E5ZGE2NDI0Mg.png",
       "matchTime": 1798030200000,
-      "status": "notstarted",
+      "status": "finished",
       "streams": [],
       "streamCount": 0
     },
@@ -506,6 +593,20 @@
       "streamCount": 0
     },
     {
+      "id": "inter-star-le-messager-ngozi-ZjoxNjE5NTYwOjMxN2E3M2FlMjg",
+      "title": "Inter Star vs Le Messager Ngozi",
+      "homeTeam": "Inter Star",
+      "awayTeam": "Le Messager Ngozi",
+      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8xMjE4MC5wbmc6NTQzOTNiNGJkNw.png",
+      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy84MTA0LnBuZzpkMDk0NTY1ODli.png",
+      "league": "Ligue A",
+      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzU2Ni5wbmc6OWM0MjUwODc0Mg.png",
+      "matchTime": 1798030800000,
+      "status": "finished",
+      "streams": [],
+      "streamCount": 0
+    },
+    {
       "id": "al-salt-doqarah-ZjoxNjQ5NjQzOmNjMTJkNGM5OTI",
       "title": "Al Salt vs Doqarah",
       "homeTeam": "Al Salt",
@@ -515,7 +616,7 @@
       "league": "League",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzM4Ny5wbmc6NDlmYTc1N2QzOQ.png",
       "matchTime": 1798030800000,
-      "status": "notstarted",
+      "status": "finished",
       "streams": [],
       "streamCount": 0
     },
@@ -529,34 +630,6 @@
       "league": "League",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzM4Ny5wbmc6NDlmYTc1N2QzOQ.png",
       "matchTime": 1798041600000,
-      "status": "notstarted",
-      "streams": [],
-      "streamCount": 0
-    },
-    {
-      "id": "kifisia-kalamata-ZjoxNjU0MTgxOjVmNWE0MzcxMDk",
-      "title": "Kifisia vs Kalamata",
-      "homeTeam": "Kifisia",
-      "awayTeam": "Kalamata",
-      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy81MDUwLnBuZzphOTIyMTgzZGEw.png",
-      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy81MDQ2LnBuZzozMDFhZDZiZmQ2.png",
-      "league": "Cup",
-      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzE5OS5wbmc6NDUxNDEwNDEwMg.png",
-      "matchTime": 1798038000000,
-      "status": "notstarted",
-      "streams": [],
-      "streamCount": 0
-    },
-    {
-      "id": "ofi-asteras-tripolis-ZjoxNjU0MTgyOjUwZDhhYmYzMjc",
-      "title": "OFI vs Asteras Tripolis",
-      "homeTeam": "OFI",
-      "awayTeam": "Asteras Tripolis",
-      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8xMTI0LnBuZzowNTZkNjg3ZGZk.png",
-      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy85NTUucG5nOmI0ZWJhNzI4NTY.png",
-      "league": "Cup",
-      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzE5OS5wbmc6NDUxNDEwNDEwMg.png",
-      "matchTime": 1798038000000,
       "status": "notstarted",
       "streams": [],
       "streamCount": 0
