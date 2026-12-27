@@ -1,94 +1,6 @@
 {
-  "updatedAt": "2026-12-27T18:01:15.520528+00:00",
+  "updatedAt": "2026-12-27T22:10:47.733298+00:00",
   "matches": [
-    {
-      "id": "manchester-united-nottingham-forest-ZjoxNTU3NTM0OmRmM2Y4MTk2NzA",
-      "title": "Manchester United vs Nottingham Forest",
-      "homeTeam": "Manchester United",
-      "awayTeam": "Nottingham Forest",
-      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8zMy5wbmc6YzVlNjMyY2FmZA.png",
-      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy82NS5wbmc6ZjVmNDdiZmJiOA.png",
-      "league": "Premier League",
-      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzM5LnBuZzo5NTkzNDU0NGUx.png",
-      "matchTime": 1798389000000,
-      "status": "inprogress",
-      "streams": [
-        {
-          "id": "stream-1",
-          "streamNo": 1,
-          "embedUrl": "https://football77.org/embed-v3/?id=ZjoxNTU3NTM0OmRmM2Y4MTk2NzA&source=lola&exp=1798394774&c=80a93ce1b6&t=4b88a036a1",
-          "expiresAt": 1798394774,
-          "source": "lola",
-          "hd": true,
-          "language": "Unknown"
-        },
-        {
-          "id": "stream-2",
-          "streamNo": 2,
-          "embedUrl": "https://football77.org/embed-v3/?id=ZjoxNTU3NTM0OmRmM2Y4MTk2NzA&source=PPV&exp=1798394774&c=80a93ce1b6&t=3b9de55133",
-          "expiresAt": 1798394774,
-          "source": "PPV",
-          "hd": true,
-          "language": "Unknown"
-        },
-        {
-          "id": "stream-3",
-          "streamNo": 3,
-          "embedUrl": "https://football77.org/embed-v3/?id=ZjoxNTU3NTM0OmRmM2Y4MTk2NzA&source=capo&exp=1798394774&c=80a93ce1b6&t=b220a50e6e",
-          "expiresAt": 1798394774,
-          "source": "capo",
-          "hd": true,
-          "language": "Unknown"
-        }
-      ],
-      "streamCount": 3
-    },
-    {
-      "id": "khalidiya-sitra-ZjoxNjUxMjc3OjRkYmY2Y2E5Mzc",
-      "title": "Khalidiya vs Sitra",
-      "homeTeam": "Khalidiya",
-      "awayTeam": "Sitra",
-      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8xNzY2Ni5wbmc6MzkxN2NiMWE5Yg.png",
-      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8xMDIzOC5wbmc6YWVkNjMzOWUxZA.png",
-      "league": "Premier League",
-      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzQxNy5wbmc6NGQ3ZGVhZWQ2YQ.png",
-      "matchTime": 1798387200000,
-      "status": "inprogress",
-      "streams": [
-        {
-          "id": "stream-1",
-          "streamNo": 1,
-          "embedUrl": "",
-          "source": "lola",
-          "hd": true,
-          "language": "Unknown"
-        }
-      ],
-      "streamCount": 1
-    },
-    {
-      "id": "muharraq-al-hidd-ZjoxNjUxMjc4OmU4ODBhYzA2ZWE",
-      "title": "Muharraq vs Al-Hidd",
-      "homeTeam": "Muharraq",
-      "awayTeam": "Al-Hidd",
-      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy81NDg4LnBuZzpmOWY1ODc4ZmE5.png",
-      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy81NDgzLnBuZzo5MDQ0NjhjMzhm.png",
-      "league": "Premier League",
-      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzQxNy5wbmc6NGQ3ZGVhZWQ2YQ.png",
-      "matchTime": 1798387200000,
-      "status": "inprogress",
-      "streams": [
-        {
-          "id": "stream-1",
-          "streamNo": 1,
-          "embedUrl": "",
-          "source": "lola",
-          "hd": true,
-          "language": "Unknown"
-        }
-      ],
-      "streamCount": 1
-    },
     {
       "id": "coventry-chelsea-ZjoxNTU3NTI4Ojg4ODRhYTFlMzA",
       "title": "Coventry vs Chelsea",
@@ -104,6 +16,20 @@
       "streamCount": 0
     },
     {
+      "id": "manchester-united-nottingham-forest-ZjoxNTU3NTM0OmRmM2Y4MTk2NzA",
+      "title": "Manchester United vs Nottingham Forest",
+      "homeTeam": "Manchester United",
+      "awayTeam": "Nottingham Forest",
+      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8zMy5wbmc6YzVlNjMyY2FmZA.png",
+      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy82NS5wbmc6ZjVmNDdiZmJiOA.png",
+      "league": "Premier League",
+      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzM5LnBuZzo5NTkzNDU0NGUx.png",
+      "matchTime": 1798389000000,
+      "status": "finished",
+      "streams": [],
+      "streamCount": 0
+    },
+    {
       "id": "crystal-palace-arsenal-ZjoxNTU3NTI5OmFiZDI4ZTU5MGI",
       "title": "Crystal Palace vs Arsenal",
       "homeTeam": "Crystal Palace",
@@ -113,7 +39,7 @@
       "league": "Premier League",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzM5LnBuZzo5NTkzNDU0NGUx.png",
       "matchTime": 1798398000000,
-      "status": "notstarted",
+      "status": "finished",
       "streams": [],
       "streamCount": 0
     },
@@ -141,7 +67,7 @@
       "league": "Premier League",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzIzMy5wbmc6YTEyYzMxZDRjOQ.png",
       "matchTime": 1798394400000,
-      "status": "notstarted",
+      "status": "finished",
       "streams": [],
       "streamCount": 0
     },
@@ -169,7 +95,35 @@
       "league": "Ligue 1",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzg0NC5wbmc6MWU3YmQ3Y2Y5Yg.png",
       "matchTime": 1798383600000,
-      "status": "notstarted",
+      "status": "finished",
+      "streams": [],
+      "streamCount": 0
+    },
+    {
+      "id": "khalidiya-sitra-ZjoxNjUxMjc3OjRkYmY2Y2E5Mzc",
+      "title": "Khalidiya vs Sitra",
+      "homeTeam": "Khalidiya",
+      "awayTeam": "Sitra",
+      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8xNzY2Ni5wbmc6MzkxN2NiMWE5Yg.png",
+      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8xMDIzOC5wbmc6YWVkNjMzOWUxZA.png",
+      "league": "Premier League",
+      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzQxNy5wbmc6NGQ3ZGVhZWQ2YQ.png",
+      "matchTime": 1798387200000,
+      "status": "finished",
+      "streams": [],
+      "streamCount": 0
+    },
+    {
+      "id": "muharraq-al-hidd-ZjoxNjUxMjc4OmU4ODBhYzA2ZWE",
+      "title": "Muharraq vs Al-Hidd",
+      "homeTeam": "Muharraq",
+      "awayTeam": "Al-Hidd",
+      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy81NDg4LnBuZzpmOWY1ODc4ZmE5.png",
+      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy81NDgzLnBuZzo5MDQ0NjhjMzhm.png",
+      "league": "Premier League",
+      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzQxNy5wbmc6NGQ3ZGVhZWQ2YQ.png",
+      "matchTime": 1798387200000,
+      "status": "finished",
       "streams": [],
       "streamCount": 0
     },
@@ -183,7 +137,7 @@
       "league": "Premier League",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzMyMi5wbmc6Njc2YzYxZThkMQ.png",
       "matchTime": 1798401600000,
-      "status": "notstarted",
+      "status": "finished",
       "streams": [],
       "streamCount": 0
     },
@@ -197,7 +151,7 @@
       "league": "Premier League",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzMyMi5wbmc6Njc2YzYxZThkMQ.png",
       "matchTime": 1798401600000,
-      "status": "notstarted",
+      "status": "finished",
       "streams": [],
       "streamCount": 0
     },
@@ -211,20 +165,20 @@
       "league": "Premier League",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzMyMi5wbmc6Njc2YzYxZThkMQ.png",
       "matchTime": 1798401600000,
-      "status": "notstarted",
+      "status": "finished",
       "streams": [],
       "streamCount": 0
     },
     {
-      "id": "cesena-pisa-ZjoxNjAxNjc2OmUwY2YyMjdhMDk",
-      "title": "Cesena vs Pisa",
-      "homeTeam": "Cesena",
-      "awayTeam": "Pisa",
-      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy81MDkucG5nOjVjNGVmMjFiMzk.png",
-      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy84MDEucG5nOjE0NTY2NTk5OTk.png",
-      "league": "Serie B",
-      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzEzNi5wbmc6OGE1YjIxNTQ2OA.png",
-      "matchTime": 1798388100000,
+      "id": "farense-portimonense-ZjoxNTc2NTgyOjU1NmQwMWQ2NDg",
+      "title": "Farense vs Portimonense",
+      "homeTeam": "Farense",
+      "awayTeam": "Portimonense",
+      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8yMzEucG5nOmU1YjlkMjFjNTA.png",
+      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8yMTYucG5nOmZkNjM3NDVmNjY.png",
+      "league": "Segunda Liga",
+      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzk1LnBuZzowOTk0MWM5YmJm.png",
+      "matchTime": 1798403400000,
       "status": "inprogress",
       "streams": [
         {
@@ -247,46 +201,15 @@
       "streamCount": 2
     },
     {
-      "id": "gent-antwerp-ZjoxNTU4NzE5OmQ0ZmM2NjEzZWI",
-      "title": "Gent vs Antwerp",
-      "homeTeam": "Gent",
-      "awayTeam": "Antwerp",
-      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy82MzEucG5nOjcxYzBmNGI5NDk.png",
-      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy83NDAucG5nOmEzZTIzYmU4YTE.png",
-      "league": "Jupiler Pro League",
-      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzE0NC5wbmc6NDc0NjQ4YWFmMg.png",
-      "matchTime": 1798392600000,
-      "status": "inprogress",
-      "streams": [
-        {
-          "id": "stream-1",
-          "streamNo": 1,
-          "embedUrl": "",
-          "source": "lola",
-          "hd": true,
-          "language": "Unknown"
-        },
-        {
-          "id": "stream-2",
-          "streamNo": 2,
-          "embedUrl": "",
-          "source": "capo",
-          "hd": true,
-          "language": "Unknown"
-        }
-      ],
-      "streamCount": 2
-    },
-    {
-      "id": "egnatia-rrogozhine-dinamo-tirana-ZjoxNjQ4MzA4OmU0NmU5NTliNDg",
-      "title": "Egnatia Rrogozhin\u00eb vs Dinamo Tirana",
-      "homeTeam": "Egnatia Rrogozhin\u00eb",
-      "awayTeam": "Dinamo Tirana",
-      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8zMzI3LnBuZzo4MjUxNTgyYTk2.png",
-      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8zMzI2LnBuZzo3NGM0M2ZiNDgy.png",
-      "league": "Super Cup",
-      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzcwOC5wbmc6ZDlmZWI5Yjk5MA.png",
-      "matchTime": 1798392600000,
+      "id": "central-la-horquetta-rangers-ZjoxNjYwODUyOjJhMGU1MTc5YTE",
+      "title": "Central vs La Horquetta Rangers",
+      "homeTeam": "Central",
+      "awayTeam": "La Horquetta Rangers",
+      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy84MDA1LnBuZzpkODAzNzFhODI0.png",
+      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8xMjU2NC5wbmc6YjFlYzQ3MDk3Mw.png",
+      "league": "Pro League",
+      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzU5MS5wbmc6ZWRlNTE2NTZmNw.png",
+      "matchTime": 1798408800000,
       "status": "inprogress",
       "streams": [
         {
@@ -324,21 +247,7 @@
       "league": "Segunda Liga",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzk1LnBuZzowOTk0MWM5YmJm.png",
       "matchTime": 1798394400000,
-      "status": "notstarted",
-      "streams": [],
-      "streamCount": 0
-    },
-    {
-      "id": "farense-portimonense-ZjoxNTc2NTgyOjU1NmQwMWQ2NDg",
-      "title": "Farense vs Portimonense",
-      "homeTeam": "Farense",
-      "awayTeam": "Portimonense",
-      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8yMzEucG5nOmU1YjlkMjFjNTA.png",
-      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8yMTYucG5nOmZkNjM3NDVmNjY.png",
-      "league": "Segunda Liga",
-      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzk1LnBuZzowOTk0MWM5YmJm.png",
-      "matchTime": 1798403400000,
-      "status": "notstarted",
+      "status": "finished",
       "streams": [],
       "streamCount": 0
     },
@@ -427,6 +336,20 @@
       "streamCount": 0
     },
     {
+      "id": "cesena-pisa-ZjoxNjAxNjc2OmUwY2YyMjdhMDk",
+      "title": "Cesena vs Pisa",
+      "homeTeam": "Cesena",
+      "awayTeam": "Pisa",
+      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy81MDkucG5nOjVjNGVmMjFiMzk.png",
+      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy84MDEucG5nOjE0NTY2NTk5OTk.png",
+      "league": "Serie B",
+      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzEzNi5wbmc6OGE1YjIxNTQ2OA.png",
+      "matchTime": 1798388100000,
+      "status": "finished",
+      "streams": [],
+      "streamCount": 0
+    },
+    {
       "id": "sampdoria-hellas-verona-ZjoxNjAxNjgxOmU4NWQwNGRkZDc",
       "title": "Sampdoria vs Hellas Verona",
       "homeTeam": "Sampdoria",
@@ -436,7 +359,7 @@
       "league": "Serie B",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzEzNi5wbmc6OGE1YjIxNTQ2OA.png",
       "matchTime": 1798396200000,
-      "status": "notstarted",
+      "status": "finished",
       "streams": [],
       "streamCount": 0
     },
@@ -455,6 +378,20 @@
       "streamCount": 0
     },
     {
+      "id": "gent-antwerp-ZjoxNTU4NzE5OmQ0ZmM2NjEzZWI",
+      "title": "Gent vs Antwerp",
+      "homeTeam": "Gent",
+      "awayTeam": "Antwerp",
+      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy82MzEucG5nOjcxYzBmNGI5NDk.png",
+      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy83NDAucG5nOmEzZTIzYmU4YTE.png",
+      "league": "Jupiler Pro League",
+      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzE0NC5wbmc6NDc0NjQ4YWFmMg.png",
+      "matchTime": 1798392600000,
+      "status": "finished",
+      "streams": [],
+      "streamCount": 0
+    },
+    {
       "id": "kv-mechelen-zulte-waregem-ZjoxNTU4NzIxOjYxMzNiNmQ4MzA",
       "title": "KV Mechelen vs Zulte Waregem",
       "homeTeam": "KV Mechelen",
@@ -464,7 +401,7 @@
       "league": "Jupiler Pro League",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzE0NC5wbmc6NDc0NjQ4YWFmMg.png",
       "matchTime": 1798395300000,
-      "status": "notstarted",
+      "status": "finished",
       "streams": [],
       "streamCount": 0
     },
@@ -548,7 +485,7 @@
       "league": "Botola Pro",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzIwMC5wbmc6ZDYyMDU0N2IyMQ.png",
       "matchTime": 1798394400000,
-      "status": "notstarted",
+      "status": "finished",
       "streams": [],
       "streamCount": 0
     },
@@ -562,7 +499,7 @@
       "league": "Botola Pro",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzIwMC5wbmc6ZDYyMDU0N2IyMQ.png",
       "matchTime": 1798394400000,
-      "status": "notstarted",
+      "status": "finished",
       "streams": [],
       "streamCount": 0
     },
@@ -576,7 +513,7 @@
       "league": "Botola Pro",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzIwMC5wbmc6ZDYyMDU0N2IyMQ.png",
       "matchTime": 1798401600000,
-      "status": "notstarted",
+      "status": "finished",
       "streams": [],
       "streamCount": 0
     },
@@ -595,6 +532,20 @@
       "streamCount": 0
     },
     {
+      "id": "egnatia-rrogozhine-dinamo-tirana-ZjoxNjQ4MzA4OmU0NmU5NTliNDg",
+      "title": "Egnatia Rrogozhin\u00eb vs Dinamo Tirana",
+      "homeTeam": "Egnatia Rrogozhin\u00eb",
+      "awayTeam": "Dinamo Tirana",
+      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8zMzI3LnBuZzo4MjUxNTgyYTk2.png",
+      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8zMzI2LnBuZzo3NGM0M2ZiNDgy.png",
+      "league": "Super Cup",
+      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzcwOC5wbmc6ZDlmZWI5Yjk5MA.png",
+      "matchTime": 1798392600000,
+      "status": "finished",
+      "streams": [],
+      "streamCount": 0
+    },
+    {
       "id": "hapoel-tel-aviv-maccabi-tel-aviv-ZjoxNjQ4MDY1OjRiNDRmZGU4N2Y",
       "title": "Hapoel Tel Aviv vs Maccabi Tel Aviv",
       "homeTeam": "Hapoel Tel Aviv",
@@ -604,21 +555,7 @@
       "league": "State Cup",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzM4NC5wbmc6N2VlNDg1MmRlNw.png",
       "matchTime": 1798394400000,
-      "status": "notstarted",
-      "streams": [],
-      "streamCount": 0
-    },
-    {
-      "id": "central-la-horquetta-rangers-ZjoxNjYwODUyOjJhMGU1MTc5YTE",
-      "title": "Central vs La Horquetta Rangers",
-      "homeTeam": "Central",
-      "awayTeam": "La Horquetta Rangers",
-      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy84MDA1LnBuZzpkODAzNzFhODI0.png",
-      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8xMjU2NC5wbmc6YjFlYzQ3MDk3Mw.png",
-      "league": "Pro League",
-      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzU5MS5wbmc6ZWRlNTE2NTZmNw.png",
-      "matchTime": 1798408800000,
-      "status": "notstarted",
+      "status": "finished",
       "streams": [],
       "streamCount": 0
     }
