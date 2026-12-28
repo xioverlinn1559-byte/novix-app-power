@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T02:06:43.850492+00:00",
+  "updatedAt": "2026-12-28T09:44:02.735524+00:00",
   "matches": [
     {
       "id": "warin-chamrap-romklao-united-ZjoxNjQ4MjM0OmNiNjY1MTJkYTY",
@@ -86,15 +86,38 @@
       "streamCount": 0
     },
     {
-      "id": "defence-force-police-ZjoxNjYwODU2OjA2N2Y2YWY0MDQ",
-      "title": "Defence Force vs Police",
-      "homeTeam": "Defence Force",
-      "awayTeam": "Police",
-      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8xMjU2My5wbmc6ZWFhNWE1YzAxYw.png",
-      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8xMjU1OS5wbmc6MjdkOTIzNjAxZQ.png",
-      "league": "Pro League",
-      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzU5MS5wbmc6ZWRlNTE2NTZmNw.png",
-      "matchTime": 1798416000000,
+      "id": "sydney-macarthur-ZjoxNTkzNzI5OjNlMGE4ZjczNWY",
+      "title": "Sydney vs Macarthur",
+      "homeTeam": "Sydney",
+      "awayTeam": "Macarthur",
+      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy85NDMucG5nOmNkNWIzMDJhNzU.png",
+      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8xNTU1MC5wbmc6ZTNmODMwZmY4ZA.png",
+      "league": "A-League",
+      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzE4OC5wbmc6MmQxYzE4NGVhNg.png",
+      "matchTime": 1798444800000,
+      "status": "inprogress",
+      "streams": [
+        {
+          "id": "stream-1",
+          "streamNo": 1,
+          "embedUrl": "",
+          "source": "lola",
+          "hd": true,
+          "language": "Unknown"
+        }
+      ],
+      "streamCount": 1
+    },
+    {
+      "id": "arema-fc-persita-ZjoxNjIyOTAzOjYwMTZhM2ZlZDE",
+      "title": "Arema FC vs Persita",
+      "homeTeam": "Arema FC",
+      "awayTeam": "Persita",
+      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8yNDM4LnBuZzo0ODRiOGMyYTdl.png",
+      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy80MjQ0LnBuZzo5N2M2MTUxNGJi.png",
+      "league": "Liga 1",
+      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzI3NC5wbmc6ZjBjYzA2YmU1MQ.png",
+      "matchTime": 1798446600000,
       "status": "inprogress",
       "streams": [
         {
@@ -118,7 +141,21 @@
       "league": "Pro League",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzU5MS5wbmc6ZWRlNTE2NTZmNw.png",
       "matchTime": 1798416000000,
-      "status": "notstarted",
+      "status": "finished",
+      "streams": [],
+      "streamCount": 0
+    },
+    {
+      "id": "defence-force-police-ZjoxNjYwODU2OjA2N2Y2YWY0MDQ",
+      "title": "Defence Force vs Police",
+      "homeTeam": "Defence Force",
+      "awayTeam": "Police",
+      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8xMjU2My5wbmc6ZWFhNWE1YzAxYw.png",
+      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8xMjU1OS5wbmc6MjdkOTIzNjAxZQ.png",
+      "league": "Pro League",
+      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzU5MS5wbmc6ZWRlNTE2NTZmNw.png",
+      "matchTime": 1798416000000,
+      "status": "finished",
       "streams": [],
       "streamCount": 0
     },
@@ -132,35 +169,7 @@
       "league": "A-League Women",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzE5MC5wbmc6ZTZjZGMwY2FmNA.png",
       "matchTime": 1798437600000,
-      "status": "notstarted",
-      "streams": [],
-      "streamCount": 0
-    },
-    {
-      "id": "sydney-macarthur-ZjoxNTkzNzI5OjNlMGE4ZjczNWY",
-      "title": "Sydney vs Macarthur",
-      "homeTeam": "Sydney",
-      "awayTeam": "Macarthur",
-      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy85NDMucG5nOmNkNWIzMDJhNzU.png",
-      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8xNTU1MC5wbmc6ZTNmODMwZmY4ZA.png",
-      "league": "A-League",
-      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzE4OC5wbmc6MmQxYzE4NGVhNg.png",
-      "matchTime": 1798444800000,
-      "status": "notstarted",
-      "streams": [],
-      "streamCount": 0
-    },
-    {
-      "id": "arema-fc-persita-ZjoxNjIyOTAzOjYwMTZhM2ZlZDE",
-      "title": "Arema FC vs Persita",
-      "homeTeam": "Arema FC",
-      "awayTeam": "Persita",
-      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8yNDM4LnBuZzo0ODRiOGMyYTdl.png",
-      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy80MjQ0LnBuZzo5N2M2MTUxNGJi.png",
-      "league": "Liga 1",
-      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzI3NC5wbmc6ZjBjYzA2YmU1MQ.png",
-      "matchTime": 1798446600000,
-      "status": "notstarted",
+      "status": "finished",
       "streams": [],
       "streamCount": 0
     },
