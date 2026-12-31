@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T00:34:28.172231+00:00",
+  "updatedAt": "2026-12-31T07:21:13.796461+00:00",
   "matches": [
     {
       "id": "waterhouse-chapelton-ZjoxNjY4MjI5OmZjY2Y1OWNhNmE",
@@ -11,18 +11,9 @@
       "league": "Premier League",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzMyMi5wbmc6Njc2YzYxZThkMQ.png",
       "matchTime": 1798675200000,
-      "status": "inprogress",
-      "streams": [
-        {
-          "id": "stream-1",
-          "streamNo": 1,
-          "embedUrl": "",
-          "source": "lola",
-          "hd": true,
-          "language": "Unknown"
-        }
-      ],
-      "streamCount": 1
+      "status": "finished",
+      "streams": [],
+      "streamCount": 0
     },
     {
       "id": "cavalier-mount-pleasant-academy-ZjoxNjY4MjMwOjg1ZGU0YTRkYzA",
@@ -132,7 +123,7 @@
       "league": "A-League Women",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzE5MC5wbmc6ZTZjZGMwY2FmNA.png",
       "matchTime": 1798694100000,
-      "status": "notstarted",
+      "status": "finished",
       "streams": [],
       "streamCount": 0
     },
