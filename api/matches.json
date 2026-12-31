@@ -1,19 +1,28 @@
 {
-  "updatedAt": "2026-12-31T15:33:23.224827+00:00",
+  "updatedAt": "2026-12-31T21:31:55.460236+00:00",
   "matches": [
     {
-      "id": "waterhouse-chapelton-ZjoxNjY4MjI5OmZjY2Y1OWNhNmE",
-      "title": "Waterhouse vs Chapelton",
-      "homeTeam": "Waterhouse",
-      "awayTeam": "Chapelton",
-      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8zNDQ3LnBuZzpiN2Q2NTZkZjA4.png",
-      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8yMDU5Ny5wbmc6ZTU1N2JiZjBhNg.png",
+      "id": "gendrim-snim-ZjoxNjYwNzI0OjFlODE3M2I5ZTE",
+      "title": "Gendrim vs SNIM",
+      "homeTeam": "Gendrim",
+      "awayTeam": "SNIM",
+      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8yMDQ3MC5wbmc6MzBiYjZhNzYxMA.png",
+      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy84MDcxLnBuZzo2ZWFmM2VjMmEx.png",
       "league": "Premier League",
-      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzMyMi5wbmc6Njc2YzYxZThkMQ.png",
-      "matchTime": 1798675200000,
-      "status": "finished",
-      "streams": [],
-      "streamCount": 0
+      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzc2Mi5wbmc6YzU5ZWVjNGFiMQ.png",
+      "matchTime": 1798746600000,
+      "status": "inprogress",
+      "streams": [
+        {
+          "id": "stream-1",
+          "streamNo": 1,
+          "embedUrl": "",
+          "source": "lola",
+          "hd": true,
+          "language": "Unknown"
+        }
+      ],
+      "streamCount": 1
     },
     {
       "id": "cavalier-mount-pleasant-academy-ZjoxNjY4MjMwOjg1ZGU0YTRkYzA",
@@ -25,9 +34,18 @@
       "league": "Premier League",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzMyMi5wbmc6Njc2YzYxZThkMQ.png",
       "matchTime": 1798747200000,
-      "status": "notstarted",
-      "streams": [],
-      "streamCount": 0
+      "status": "inprogress",
+      "streams": [
+        {
+          "id": "stream-1",
+          "streamNo": 1,
+          "embedUrl": "",
+          "source": "lola",
+          "hd": true,
+          "language": "Unknown"
+        }
+      ],
+      "streamCount": 1
     },
     {
       "id": "portmore-united-arnett-gardens-ZjoxNjY4MjMxOjNkOWMzY2ZhN2Y",
@@ -39,9 +57,18 @@
       "league": "Premier League",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzMyMi5wbmc6Njc2YzYxZThkMQ.png",
       "matchTime": 1798747200000,
-      "status": "notstarted",
-      "streams": [],
-      "streamCount": 0
+      "status": "inprogress",
+      "streams": [
+        {
+          "id": "stream-1",
+          "streamNo": 1,
+          "embedUrl": "",
+          "source": "lola",
+          "hd": true,
+          "language": "Unknown"
+        }
+      ],
+      "streamCount": 1
     },
     {
       "id": "racing-united-molynes-united-ZjoxNjY4MjMyOmJiNTEyODdiNmI",
@@ -53,9 +80,18 @@
       "league": "Premier League",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzMyMi5wbmc6Njc2YzYxZThkMQ.png",
       "matchTime": 1798747200000,
-      "status": "notstarted",
-      "streams": [],
-      "streamCount": 0
+      "status": "inprogress",
+      "streams": [
+        {
+          "id": "stream-1",
+          "streamNo": 1,
+          "embedUrl": "",
+          "source": "lola",
+          "hd": true,
+          "language": "Unknown"
+        }
+      ],
+      "streamCount": 1
     },
     {
       "id": "tivoli-gardens-tru-juice-ZjoxNjY4MjMzOjVkNzc2YzllZjQ",
@@ -67,9 +103,18 @@
       "league": "Premier League",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzMyMi5wbmc6Njc2YzYxZThkMQ.png",
       "matchTime": 1798747200000,
-      "status": "notstarted",
-      "streams": [],
-      "streamCount": 0
+      "status": "inprogress",
+      "streams": [
+        {
+          "id": "stream-1",
+          "streamNo": 1,
+          "embedUrl": "",
+          "source": "lola",
+          "hd": true,
+          "language": "Unknown"
+        }
+      ],
+      "streamCount": 1
     },
     {
       "id": "nouakchott-academie-ac-douane-ZjoxNjYwNzIzOjk3MmY3ZDIwODk",
@@ -81,69 +126,9 @@
       "league": "Premier League",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzc2Mi5wbmc6YzU5ZWVjNGFiMQ.png",
       "matchTime": 1798736400000,
-      "status": "notstarted",
+      "status": "finished",
       "streams": [],
       "streamCount": 0
-    },
-    {
-      "id": "gendrim-snim-ZjoxNjYwNzI0OjFlODE3M2I5ZTE",
-      "title": "Gendrim vs SNIM",
-      "homeTeam": "Gendrim",
-      "awayTeam": "SNIM",
-      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8yMDQ3MC5wbmc6MzBiYjZhNzYxMA.png",
-      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy84MDcxLnBuZzo2ZWFmM2VjMmEx.png",
-      "league": "Premier League",
-      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzc2Mi5wbmc6YzU5ZWVjNGFiMQ.png",
-      "matchTime": 1798746600000,
-      "status": "notstarted",
-      "streams": [],
-      "streamCount": 0
-    },
-    {
-      "id": "sohar-saham-ZjoxNjY3Mzc3OjUzODUyMzMwOTQ",
-      "title": "Sohar vs Saham",
-      "homeTeam": "Sohar",
-      "awayTeam": "Saham",
-      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy81MzM2LnBuZzo3ODAwZGE0ZGE4.png",
-      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy81MzM1LnBuZzphMTNkZWQxYjE4.png",
-      "league": "Professional League",
-      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzQwNi5wbmc6Y2ZiMTJlYjc0NA.png",
-      "matchTime": 1798730400000,
-      "status": "inprogress",
-      "streams": [
-        {
-          "id": "stream-1",
-          "streamNo": 1,
-          "embedUrl": "",
-          "source": "lola",
-          "hd": true,
-          "language": "Unknown"
-        }
-      ],
-      "streamCount": 1
-    },
-    {
-      "id": "pyramids-fc-national-bank-of-egypt-ZjoxNjQ5OTkyOmVjM2M5N2QyZWY",
-      "title": "Pyramids FC vs National Bank of Egypt",
-      "homeTeam": "Pyramids FC",
-      "awayTeam": "National Bank of Egypt",
-      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8xMDM2LnBuZzpjY2QwMTkzYjlk.png",
-      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8xNTU3MC5wbmc6OTMxYzk4ODdlOQ.png",
-      "league": "Cup",
-      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzcxNC5wbmc6NjQ3MTdhNDcyOA.png",
-      "matchTime": 1798722000000,
-      "status": "inprogress",
-      "streams": [
-        {
-          "id": "stream-1",
-          "streamNo": 1,
-          "embedUrl": "",
-          "source": "lola",
-          "hd": true,
-          "language": "Unknown"
-        }
-      ],
-      "streamCount": 1
     },
     {
       "id": "al-kholood-al-hazm-ZjoxNjAzMTIxOjg4NmQ2OTgyYzA",
@@ -155,169 +140,6 @@
       "league": "Pro League",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzMwNy5wbmc6MWUyNGQ5ZGI4NA.png",
       "matchTime": 1798729800000,
-      "status": "inprogress",
-      "streams": [
-        {
-          "id": "stream-1",
-          "streamNo": 1,
-          "embedUrl": "",
-          "source": "lola",
-          "hd": true,
-          "language": "Unknown"
-        }
-      ],
-      "streamCount": 1
-    },
-    {
-      "id": "cs-cartagines-deportivo-saprissa-ZjoxNjY3Mzc5OmI2OTg3MjNlNzg",
-      "title": "CS Cartagines vs Deportivo Saprissa",
-      "homeTeam": "CS Cartagines",
-      "awayTeam": "Deportivo Saprissa",
-      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy84MjAucG5nOjExOTQzZGQyMDM.png",
-      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy84MTYucG5nOmYwMzk1MzM4MWY.png",
-      "league": "Primera Divisi\u00f3n",
-      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzE2Mi5wbmc6YTc3MGIzMzM2Mg.png",
-      "matchTime": 1798682400000,
-      "status": "finished",
-      "streams": [],
-      "streamCount": 0
-    },
-    {
-      "id": "central-coast-mariners-w-melbourne-city-w-ZjoxNjMyMTQ3OmVjMDY4ZjM0ZmM",
-      "title": "Central Coast Mariners W vs Melbourne City W",
-      "homeTeam": "Central Coast Mariners W",
-      "awayTeam": "Melbourne City W",
-      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8yMjI5Mi5wbmc6MmRkMjllMzJjNQ.png",
-      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8xOTcxLnBuZzpkY2U0MGUxOGRk.png",
-      "league": "A-League Women",
-      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzE5MC5wbmc6ZTZjZGMwY2FmNA.png",
-      "matchTime": 1798694100000,
-      "status": "finished",
-      "streams": [],
-      "streamCount": 0
-    },
-    {
-      "id": "central-coast-mariners-melbourne-city-ZjoxNTkzNzMyOmM5NWQ2YjgyYTM",
-      "title": "Central Coast Mariners vs Melbourne City",
-      "homeTeam": "Central Coast Mariners",
-      "awayTeam": "Melbourne City",
-      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy85NDEucG5nOjFjNDcxZDY3ZDk.png",
-      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy85NDUucG5nOjAzZDEwZTBhM2U.png",
-      "league": "A-League",
-      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzE4OC5wbmc6MmQxYzE4NGVhNg.png",
-      "matchTime": 1798704000000,
-      "status": "finished",
-      "streams": [],
-      "streamCount": 0
-    },
-    {
-      "id": "felgueiras-1932-estrela-ZjoxNjUxMjgwOjQzN2Y0ZTg1YjY",
-      "title": "Felgueiras 1932 vs Estrela",
-      "homeTeam": "Felgueiras 1932",
-      "awayTeam": "Estrela",
-      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy80NzQ0LnBuZzo0M2IyNmQ5NjY3.png",
-      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8xNTEzMC5wbmc6NWU2MTNiMDMzYw.png",
-      "league": "Ta\u00e7a de Portugal",
-      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzk2LnBuZzo3ZmQ4YzAwNjg2.png",
-      "matchTime": 1798714800000,
-      "status": "finished",
-      "streams": [],
-      "streamCount": 0
-    },
-    {
-      "id": "al-karkh-zakho-ZjoxNjI4MDkwOmM0NmE3MWZiNGM",
-      "title": "Al Karkh vs Zakho",
-      "homeTeam": "Al Karkh",
-      "awayTeam": "Zakho",
-      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8xNTU0NC5wbmc6ZDYwZjFkMTUwMA.png",
-      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8xNTU0Ny5wbmc6OTAyODhmNzBjMQ.png",
-      "league": "Iraqi League",
-      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzU0Mi5wbmc6NTBjNDE2ODQ2ZA.png",
-      "matchTime": 1798715700000,
-      "status": "finished",
-      "streams": [],
-      "streamCount": 0
-    },
-    {
-      "id": "gharraf-al-karma-ZjoxNjI4MDg5OmQ2ZTQ0MTRiMGY",
-      "title": "Gharraf vs Al-Karma",
-      "homeTeam": "Gharraf",
-      "awayTeam": "Al-Karma",
-      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8yNjYwMC5wbmc6MDk4Y2Q2ZTNmZA.png",
-      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8yNTA2My5wbmc6NDYwNDZlOGIxNg.png",
-      "league": "Iraqi League",
-      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzU0Mi5wbmc6NTBjNDE2ODQ2ZA.png",
-      "matchTime": 1798723800000,
-      "status": "finished",
-      "streams": [],
-      "streamCount": 0
-    },
-    {
-      "id": "doqarah-al-ramtha-ZjoxNjQ5NjUxOmI1NmZhYzc3Yzg",
-      "title": "Doqarah vs Al Ramtha",
-      "homeTeam": "Doqarah",
-      "awayTeam": "Al Ramtha",
-      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8yMjE4OC5wbmc6NTllNmJjZTVjMQ.png",
-      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy80NTM0LnBuZzo2ZGY5MjhkMzUz.png",
-      "league": "League",
-      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzM4Ny5wbmc6NDlmYTc1N2QzOQ.png",
-      "matchTime": 1798718400000,
-      "status": "finished",
-      "streams": [],
-      "streamCount": 0
-    },
-    {
-      "id": "damac-al-jabalain-ZjoxNjA0MTE1OjFhZDE4MmU4ZmY",
-      "title": "Damac vs Al Jabalain",
-      "homeTeam": "Damac",
-      "awayTeam": "Al Jabalain",
-      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8yOTU2LnBuZzo5MmMxYjYwMzU4.png",
-      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8yOTU4LnBuZzo2YWVjYjYzYWM0.png",
-      "league": "Division 1",
-      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzMwOC5wbmc6NjQyYjg4NmE1YQ.png",
-      "matchTime": 1798720800000,
-      "status": "finished",
-      "streams": [],
-      "streamCount": 0
-    },
-    {
-      "id": "sur-dhofar-ZjoxNjY3Mzc2OjY3MGZmZTJlNjI",
-      "title": "Sur vs Dhofar",
-      "homeTeam": "Sur",
-      "awayTeam": "Dhofar",
-      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy81MzM3LnBuZzpmZjE3ZWM2NTE1.png",
-      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy81MzMwLnBuZzo1ZWFjZjZhMWFh.png",
-      "league": "Professional League",
-      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzQwNi5wbmc6Y2ZiMTJlYjc0NA.png",
-      "matchTime": 1798721100000,
-      "status": "finished",
-      "streams": [],
-      "streamCount": 0
-    },
-    {
-      "id": "zamalek-sc-enppi-ZjoxNjQ5OTkzOjQyNDE4ZDcxNzc",
-      "title": "Zamalek SC vs Enppi",
-      "homeTeam": "Zamalek SC",
-      "awayTeam": "Enppi",
-      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8xMDQwLnBuZzo5NDVjMWY2N2Y3.png",
-      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8xMDM3LnBuZzpkOWM2YzNlNWVj.png",
-      "league": "Cup",
-      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzcxNC5wbmc6NjQ3MTdhNDcyOA.png",
-      "matchTime": 1798722000000,
-      "status": "finished",
-      "streams": [],
-      "streamCount": 0
-    },
-    {
-      "id": "al-ettifaq-al-fayha-ZjoxNjAzMTE4OmQ4ZGNkZWZiZjI",
-      "title": "Al-Ettifaq vs Al-Fayha",
-      "homeTeam": "Al-Ettifaq",
-      "awayTeam": "Al-Fayha",
-      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8yOTM0LnBuZzozZTQ4ODE4Zjdh.png",
-      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8yOTQ0LnBuZzo5YmE1NDQ1MTcz.png",
-      "league": "Pro League",
-      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzMwNy5wbmc6MWUyNGQ5ZGI4NA.png",
-      "matchTime": 1798722600000,
       "status": "finished",
       "streams": [],
       "streamCount": 0
@@ -332,7 +154,21 @@
       "league": "Pro League",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzMwNy5wbmc6MWUyNGQ5ZGI4NA.png",
       "matchTime": 1798736400000,
-      "status": "notstarted",
+      "status": "finished",
+      "streams": [],
+      "streamCount": 0
+    },
+    {
+      "id": "sohar-saham-ZjoxNjY3Mzc3OjUzODUyMzMwOTQ",
+      "title": "Sohar vs Saham",
+      "homeTeam": "Sohar",
+      "awayTeam": "Saham",
+      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy81MzM2LnBuZzo3ODAwZGE0ZGE4.png",
+      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy81MzM1LnBuZzphMTNkZWQxYjE4.png",
+      "league": "Professional League",
+      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzQwNi5wbmc6Y2ZiMTJlYjc0NA.png",
+      "matchTime": 1798730400000,
+      "status": "finished",
       "streams": [],
       "streamCount": 0
     }
