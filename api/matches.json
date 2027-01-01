@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T17:44:10.513528+00:00",
+  "updatedAt": "2027-01-01T22:54:36.182222+00:00",
   "matches": [
     {
       "id": "colwyn-bay-caernarfon-town-ZjoxNTc2MDU2OmFmNGI5NTg3M2M",
@@ -11,18 +11,9 @@
       "league": "Premier League",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzExMC5wbmc6ODAyNWQ4NjE4Mg.png",
       "matchTime": 1798823700000,
-      "status": "inprogress",
-      "streams": [
-        {
-          "id": "stream-1",
-          "streamNo": 1,
-          "embedUrl": "",
-          "source": "lola",
-          "hd": true,
-          "language": "Unknown"
-        }
-      ],
-      "streamCount": 1
+      "status": "finished",
+      "streams": [],
+      "streamCount": 0
     },
     {
       "id": "nouakchott-king-s-tevragh-zeine-ZjoxNjYwNzI2OjkwMzcyYzJiY2U",
@@ -34,18 +25,9 @@
       "league": "Premier League",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzc2Mi5wbmc6YzU5ZWVjNGFiMQ.png",
       "matchTime": 1798824600000,
-      "status": "inprogress",
-      "streams": [
-        {
-          "id": "stream-1",
-          "streamNo": 1,
-          "embedUrl": "",
-          "source": "lola",
-          "hd": true,
-          "language": "Unknown"
-        }
-      ],
-      "streamCount": 1
+      "status": "finished",
+      "streams": [],
+      "streamCount": 0
     },
     {
       "id": "leeds-everton-ZjoxNTU3NTUyOjYyNGY3Mjk3ZGY",
@@ -57,7 +39,21 @@
       "league": "Premier League",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzM5LnBuZzo5NTkzNDU0NGUx.png",
       "matchTime": 1798833600000,
-      "status": "notstarted",
+      "status": "finished",
+      "streams": [],
+      "streamCount": 0
+    },
+    {
+      "id": "neom-al-ahli-jeddah-ZjoxNjAzMTI0OmRiMzZlZjBiNDk",
+      "title": "NEOM vs Al-Ahli Jeddah",
+      "homeTeam": "NEOM",
+      "awayTeam": "Al-Ahli Jeddah",
+      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8xMDUxMy5wbmc6OTU4M2ZmMDk2Yg.png",
+      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8yOTI5LnBuZzoyZWJmZmRjYzRl.png",
+      "league": "Pro League",
+      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzMwNy5wbmc6MWUyNGQ5ZGI4NA.png",
+      "matchTime": 1798812000000,
+      "status": "finished",
       "streams": [],
       "streamCount": 0
     },
@@ -71,102 +67,6 @@
       "league": "Pro League",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzMwNy5wbmc6MWUyNGQ5ZGI4NA.png",
       "matchTime": 1798821000000,
-      "status": "inprogress",
-      "streams": [
-        {
-          "id": "stream-1",
-          "streamNo": 1,
-          "embedUrl": "",
-          "source": "lola",
-          "hd": true,
-          "language": "Unknown"
-        },
-        {
-          "id": "stream-2",
-          "streamNo": 2,
-          "embedUrl": "",
-          "source": "capo",
-          "hd": true,
-          "language": "Unknown"
-        }
-      ],
-      "streamCount": 2
-    },
-    {
-      "id": "burnley-sheffield-utd-ZjoxNTYzMzczOjQ0ZjJiYzM2N2Q",
-      "title": "Burnley vs Sheffield Utd",
-      "homeTeam": "Burnley",
-      "awayTeam": "Sheffield Utd",
-      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy80NC5wbmc6MjE1MDQxZmU1Yg.png",
-      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy82Mi5wbmc6NjlmOTAxYjAxMg.png",
-      "league": "Championship",
-      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzQwLnBuZzozMDk5ZWNiYTRm.png",
-      "matchTime": 1798824600000,
-      "status": "inprogress",
-      "streams": [
-        {
-          "id": "stream-1",
-          "streamNo": 1,
-          "embedUrl": "https://football77.org/embed-v3/?id=ZjoxNTYzMzczOjQ0ZjJiYzM2N2Q&source=lola&exp=1798825750&c=80a93ce1b6&t=39ef18e029",
-          "expiresAt": 1798825750,
-          "source": "lola",
-          "hd": true,
-          "language": "Unknown"
-        },
-        {
-          "id": "stream-2",
-          "streamNo": 2,
-          "embedUrl": "https://football77.org/embed-v3/?id=ZjoxNTYzMzczOjQ0ZjJiYzM2N2Q&source=PPV&exp=1798825750&c=80a93ce1b6&t=587d3d51ff",
-          "expiresAt": 1798825750,
-          "source": "PPV",
-          "hd": true,
-          "language": "Unknown"
-        },
-        {
-          "id": "stream-3",
-          "streamNo": 3,
-          "embedUrl": "https://football77.org/embed-v3/?id=ZjoxNTYzMzczOjQ0ZjJiYzM2N2Q&source=capo&exp=1798825750&c=80a93ce1b6&t=c7ebca69dd",
-          "expiresAt": 1798825750,
-          "source": "capo",
-          "hd": true,
-          "language": "Unknown"
-        }
-      ],
-      "streamCount": 3
-    },
-    {
-      "id": "al-kharaitiyat-al-waab-ZjoxNjYwMzIxOmExMDMyOWEzZTA",
-      "title": "Al Kharaitiyat vs Al Waab",
-      "homeTeam": "Al Kharaitiyat",
-      "awayTeam": "Al Waab",
-      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8yODk0LnBuZzoyN2NjMjkyYWIx.png",
-      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy83NTc3LnBuZzozYzM0OGI3Mjg1.png",
-      "league": "Emir Cup",
-      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzgyNC5wbmc6NWQ0ZDZkYzhjNg.png",
-      "matchTime": 1798819200000,
-      "status": "inprogress",
-      "streams": [
-        {
-          "id": "stream-1",
-          "streamNo": 1,
-          "embedUrl": "",
-          "source": "lola",
-          "hd": true,
-          "language": "Unknown"
-        }
-      ],
-      "streamCount": 1
-    },
-    {
-      "id": "neom-al-ahli-jeddah-ZjoxNjAzMTI0OmRiMzZlZjBiNDk",
-      "title": "NEOM vs Al-Ahli Jeddah",
-      "homeTeam": "NEOM",
-      "awayTeam": "Al-Ahli Jeddah",
-      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8xMDUxMy5wbmc6OTU4M2ZmMDk2Yg.png",
-      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8yOTI5LnBuZzoyZWJmZmRjYzRl.png",
-      "league": "Pro League",
-      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzMwNy5wbmc6MWUyNGQ5ZGI4NA.png",
-      "matchTime": 1798812000000,
       "status": "finished",
       "streams": [],
       "streamCount": 0
@@ -307,6 +207,20 @@
       "league": "Championship",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzQwLnBuZzozMDk5ZWNiYTRm.png",
       "matchTime": 1798815600000,
+      "status": "finished",
+      "streams": [],
+      "streamCount": 0
+    },
+    {
+      "id": "burnley-sheffield-utd-ZjoxNTYzMzczOjQ0ZjJiYzM2N2Q",
+      "title": "Burnley vs Sheffield Utd",
+      "homeTeam": "Burnley",
+      "awayTeam": "Sheffield Utd",
+      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy80NC5wbmc6MjE1MDQxZmU1Yg.png",
+      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy82Mi5wbmc6NjlmOTAxYjAxMg.png",
+      "league": "Championship",
+      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzQwLnBuZzozMDk5ZWNiYTRm.png",
+      "matchTime": 1798824600000,
       "status": "finished",
       "streams": [],
       "streamCount": 0
@@ -587,6 +501,20 @@
       "league": "Cup",
       "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzcxNC5wbmc6NjQ3MTdhNDcyOA.png",
       "matchTime": 1798815600000,
+      "status": "finished",
+      "streams": [],
+      "streamCount": 0
+    },
+    {
+      "id": "al-kharaitiyat-al-waab-ZjoxNjYwMzIxOmExMDMyOWEzZTA",
+      "title": "Al Kharaitiyat vs Al Waab",
+      "homeTeam": "Al Kharaitiyat",
+      "awayTeam": "Al Waab",
+      "homeLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy8yODk0LnBuZzoyN2NjMjkyYWIx.png",
+      "awayLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC90ZWFtcy83NTc3LnBuZzozYzM0OGI3Mjg1.png",
+      "league": "Emir Cup",
+      "leagueLogo": "https://img.sportsrc.org/v3/assets/dTpmb290YmFsbC9sZWFndWVzLzgyNC5wbmc6NWQ0ZDZkYzhjNg.png",
+      "matchTime": 1798819200000,
       "status": "finished",
       "streams": [],
       "streamCount": 0
